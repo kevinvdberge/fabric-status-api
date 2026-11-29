@@ -1,9 +1,54 @@
 {
-  "generatedAt": "2026-11-29T01:10:36.181Z",
+  "generatedAt": "2026-11-29T08:45:05.979Z",
   "sourceUrl": "https://www.fabric-gps.com/api/changelog?days=30",
-  "count": 71,
+  "count": 74,
   "changelog": {
     "days": [
+      {
+        "count": 3,
+        "date": "2026-11-29",
+        "items": [
+          {
+            "active": true,
+            "changed_columns": [
+              "Added to roadmap"
+            ],
+            "feature_name": "Enhanced Monitoring Support for High Concurrency Notebook Sessions",
+            "last_modified": "2026-11-29",
+            "product_name": "Data Engineering",
+            "release_date": "Q2 2026",
+            "release_item_id": "bf9882f5-2c93-ef11-ac21-0022480ad80e",
+            "release_status": "Shipped",
+            "release_type": "General availability"
+          },
+          {
+            "active": true,
+            "changed_columns": [
+              "Added to roadmap"
+            ],
+            "feature_name": "On-prem data source support inside Notebook",
+            "last_modified": "2026-11-29",
+            "product_name": "Data Engineering",
+            "release_date": "Q4 2026",
+            "release_item_id": "63bc9274-98eb-f111-84e7-e4fade55d2f2",
+            "release_status": "Shipped",
+            "release_type": "Public preview"
+          },
+          {
+            "active": true,
+            "changed_columns": [
+              "Release Status Planned -> Shipped"
+            ],
+            "feature_name": "Spark Diagnostic Emitter for Spark 4.1",
+            "last_modified": "2026-11-29",
+            "product_name": "Data Engineering",
+            "release_date": "Q3 2026",
+            "release_item_id": "97bef576-3550-f111-bec7-6045bd00fc61",
+            "release_status": "Shipped",
+            "release_type": "General availability"
+          }
+        ]
+      },
       {
         "count": 3,
         "date": "2026-11-24",
@@ -1048,6 +1093,6 @@
         ]
       }
     ],
-    "total_items": 71
+    "total_items": 74
   }
 }

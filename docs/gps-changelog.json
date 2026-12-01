@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-30T15:32:25.299Z",
+  "generatedAt": "2026-12-01T06:07:35.145Z",
   "sourceUrl": "https://www.fabric-gps.com/api/changelog?days=30",
-  "count": 73,
+  "count": 72,
   "changelog": {
     "days": [
       {
@@ -1053,27 +1053,8 @@
             "release_type": "Public preview"
           }
         ]
-      },
-      {
-        "count": 1,
-        "date": "2026-10-31",
-        "items": [
-          {
-            "active": false,
-            "changed_columns": [
-              "Removed from Roadmap"
-            ],
-            "feature_name": "Dataflows - Merge/Upsert Support for Output Destinations",
-            "last_modified": "2026-10-31",
-            "product_name": "Data Factory",
-            "release_date": "Q1 2027",
-            "release_item_id": "67d0f235-4521-f011-9989-6045bd030c4d",
-            "release_status": "Planned",
-            "release_type": "Public preview"
-          }
-        ]
       }
     ],
-    "total_items": 73
+    "total_items": 72
   }
 }

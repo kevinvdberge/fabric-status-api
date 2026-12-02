@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T06:07:35.145Z",
+  "generatedAt": "2026-12-02T02:22:58.667Z",
   "sourceUrl": "https://www.fabric-gps.com/api/filter-options",
   "filterOptions": {
     "product_names": [
@@ -13,6 +13,7 @@
       "Data Factory",
       "Data Science",
       "Data Warehouse",
+      "Fabric apps",
       "Fabric Developer Experiences",
       "Fabric Ecosystem",
       "Fabric HorizonDB",

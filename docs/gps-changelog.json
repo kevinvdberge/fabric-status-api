@@ -1,9 +1,119 @@
 {
-  "generatedAt": "2026-12-01T06:07:35.145Z",
+  "generatedAt": "2026-12-02T02:22:58.667Z",
   "sourceUrl": "https://www.fabric-gps.com/api/changelog?days=30",
-  "count": 72,
+  "count": 79,
   "changelog": {
     "days": [
+      {
+        "count": 8,
+        "date": "2026-12-01",
+        "items": [
+          {
+            "active": true,
+            "changed_columns": [
+              "Added to roadmap"
+            ],
+            "feature_name": "OneLake catalog - Business glossary",
+            "last_modified": "2026-12-01",
+            "product_name": "Administration, Governance and Security",
+            "release_date": "Q2 2027",
+            "release_item_id": "119b19a6-70ed-f111-84e7-e4fade55d2b0",
+            "release_status": "Planned",
+            "release_type": "Public preview"
+          },
+          {
+            "active": true,
+            "changed_columns": [
+              "Release Date 2027-03-31 -> 2027-06-30"
+            ],
+            "feature_name": "Feature Store",
+            "last_modified": "2026-12-01",
+            "product_name": "Data Science",
+            "release_date": "Q2 2027",
+            "release_item_id": "75004e12-2158-f111-bec7-6045bd00f798",
+            "release_status": "Planned",
+            "release_type": "Public preview"
+          },
+          {
+            "active": true,
+            "changed_columns": [
+              "Added to roadmap"
+            ],
+            "feature_name": "Anonymous Data Access",
+            "last_modified": "2026-12-01",
+            "product_name": "Fabric apps",
+            "release_date": "Q3 2026",
+            "release_item_id": "e6507870-5896-f111-8075-70a8a5aeeb54",
+            "release_status": "Shipped",
+            "release_type": "General availability"
+          },
+          {
+            "active": true,
+            "changed_columns": [
+              "Added to roadmap"
+            ],
+            "feature_name": "Fabric apps and Rayfin",
+            "last_modified": "2026-12-01",
+            "product_name": "Fabric apps",
+            "release_date": "Q4 2026",
+            "release_item_id": "6c82e242-97c6-f111-aaad-000d3a5983ef",
+            "release_status": "Planned",
+            "release_type": "General availability"
+          },
+          {
+            "active": true,
+            "changed_columns": [
+              "Added to roadmap"
+            ],
+            "feature_name": "Functions",
+            "last_modified": "2026-12-01",
+            "product_name": "Fabric apps",
+            "release_date": "Q3 2026",
+            "release_item_id": "1815358b-2a70-f111-ab0d-000d3a5b007c",
+            "release_status": "Shipped",
+            "release_type": "General availability"
+          },
+          {
+            "active": true,
+            "changed_columns": [
+              "Added to roadmap"
+            ],
+            "feature_name": "Storage",
+            "last_modified": "2026-12-01",
+            "product_name": "Fabric apps",
+            "release_date": "Q3 2026",
+            "release_item_id": "84b3f55d-5e96-f111-8075-70a8a5aeeb54",
+            "release_status": "Shipped",
+            "release_type": "General availability"
+          },
+          {
+            "active": true,
+            "changed_columns": [
+              "Description updated"
+            ],
+            "feature_name": "Git Integration - Branch workspace admin profile",
+            "last_modified": "2026-12-01",
+            "product_name": "Fabric Developer Experiences",
+            "release_date": "Q1 2027",
+            "release_item_id": "97387551-49e6-f111-84e7-e4fade55d2a0",
+            "release_status": "Planned",
+            "release_type": "General availability"
+          },
+          {
+            "active": true,
+            "changed_columns": [
+              "Added to roadmap"
+            ],
+            "feature_name": "Git Integration - New APIs",
+            "last_modified": "2026-12-01",
+            "product_name": "Fabric Developer Experiences",
+            "release_date": "Q1 2027",
+            "release_item_id": "4739d37b-41e7-f111-84e7-e4fade55d2a0",
+            "release_status": "Planned",
+            "release_type": "Public preview"
+          }
+        ]
+      },
       {
         "count": 3,
         "date": "2026-11-29",
@@ -95,7 +205,7 @@
         ]
       },
       {
-        "count": 3,
+        "count": 2,
         "date": "2026-11-23",
         "items": [
           {
@@ -110,19 +220,6 @@
             "release_date": "Q4 2026",
             "release_item_id": "edb33b5b-7f5d-f011-bec2-0022480939f0",
             "release_status": "Shipped",
-            "release_type": "General availability"
-          },
-          {
-            "active": true,
-            "changed_columns": [
-              "Added to roadmap"
-            ],
-            "feature_name": "Git Integration - Branch workspace admin profile",
-            "last_modified": "2026-11-23",
-            "product_name": "Fabric Developer Experiences",
-            "release_date": "Q1 2027",
-            "release_item_id": "97387551-49e6-f111-84e7-e4fade55d2a0",
-            "release_status": "Planned",
             "release_type": "General availability"
           },
           {
@@ -1055,6 +1152,6 @@
         ]
       }
     ],
-    "total_items": 72
+    "total_items": 79
   }
 }

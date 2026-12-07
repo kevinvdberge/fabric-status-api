@@ -1,9 +1,39 @@
 {
-  "generatedAt": "2026-12-07T08:14:11.408Z",
+  "generatedAt": "2026-12-07T21:56:14.825Z",
   "sourceUrl": "https://www.fabric-gps.com/api/releases?page_size=100&sort=last_modified",
   "count": 100,
   "releases": {
     "data": [
+      {
+        "active": true,
+        "blog_title": "Secure Mirrored Azure Databricks Data in Fabric with OneLake security",
+        "blog_url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/secure-mirrored-azure-databricks-datanbspin-fabric-with-onelake-securitynbsp/5172719",
+        "feature_description": "Tenant and Workspace level private link and OAP support for OneLake's Databricks Mirrored Catalog item.",
+        "feature_description_html": "<p>Tenant and Workspace level private link and OAP support for OneLake's Databricks Mirrored Catalog item.</p>",
+        "feature_name": "Databricks Mirroring Catalog Tenant and Workspace PL and OAP",
+        "last_modified": "2026-12-07",
+        "product_id": "338c69fe-dcd6-ee11-9079-000d3a310f67",
+        "product_name": "OneLake",
+        "release_date": "Q1 2027",
+        "release_item_id": "71757b56-6bf2-f111-84e9-6045bd033c2e",
+        "release_status": "Planned",
+        "release_type": "General availability"
+      },
+      {
+        "active": true,
+        "blog_title": "What’s next for Fabric IQ Ontology: The operational context that powers your AI agents (Preview)",
+        "blog_url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/whats-next-for-fabric-iq-ontology-the-operational-context-that-powers-your-ai-ag/5172145",
+        "feature_description": "General availability of the Microsoft Fabric IQ Ontology item enables teams to maintain a shared model of business entities, properties, and relationships in Fabric. Modelers can connect those definitions to supported data sources and provide business context to supported analytics and agent experiences. The release covers the ontology item and its supported capabilities; individual integrations, security features, and advanced modeling capabilities retain their own release milestones.",
+        "feature_description_html": "<p>General availability of the Microsoft Fabric IQ Ontology item enables teams to maintain a shared model of business entities, properties, and relationships in Fabric. Modelers can connect those definitions to supported data sources and provide business context to supported analytics and agent experiences. The release covers the ontology item and its supported capabilities; individual integrations, security features, and advanced modeling capabilities retain their own release milestones.</p>",
+        "feature_name": "Ontology item GA",
+        "last_modified": "2026-12-07",
+        "product_id": "cef5a30d-562f-f011-8c4d-6045bd096d8f",
+        "product_name": "IQ",
+        "release_date": "Q1 2027",
+        "release_item_id": "2a543dc3-74db-f011-8544-000d3a3740cc",
+        "release_status": "Planned",
+        "release_type": "General availability"
+      },
       {
         "active": true,
         "blog_title": "Introducing Apache Airflow job in Microsoft Fabric",
@@ -1431,21 +1461,6 @@
       },
       {
         "active": true,
-        "blog_title": "What’s next for Fabric IQ Ontology: The operational context that powers your AI agents (Preview)",
-        "blog_url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/whats-next-for-fabric-iq-ontology-the-operational-context-that-powers-your-ai-ag/5172145",
-        "feature_description": "General availability of the Microsoft Fabric IQ Ontology item enables teams to maintain a shared model of business entities, properties, and relationships in Fabric. Modelers can connect those definitions to supported data sources and provide business context to supported analytics and agent experiences. The release covers the ontology item and its supported capabilities; individual integrations, security features, and advanced modeling capabilities retain their own release milestones.",
-        "feature_description_html": "<p>General availability of the Microsoft Fabric IQ Ontology item enables teams to maintain a shared model of business entities, properties, and relationships in Fabric. Modelers can connect those definitions to supported data sources and provide business context to supported analytics and agent experiences. The release covers the ontology item and its supported capabilities; individual integrations, security features, and advanced modeling capabilities retain their own release milestones.</p>",
-        "feature_name": "Ontology item GA",
-        "last_modified": "2026-10-28",
-        "product_id": "cef5a30d-562f-f011-8c4d-6045bd096d8f",
-        "product_name": "IQ",
-        "release_date": "Q2 2027",
-        "release_item_id": "2a543dc3-74db-f011-8544-000d3a3740cc",
-        "release_status": "Planned",
-        "release_type": "General availability"
-      },
-      {
-        "active": true,
         "blog_title": "Securing the Power Query connector ecosystem in Fabric",
         "blog_url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Securing-the-Power-Query-connector-ecosystem-in-Fabric/ba-p/5195164",
         "feature_description": "Microsoft Fabric will introduce a modernized replacement for the existing Exchange connector, improving the foundation for connecting to Exchange data through Power Query-based experiences.",
@@ -1488,21 +1503,6 @@
         "release_item_id": "714d2deb-263e-f111-88b5-6045bd0066ad",
         "release_status": "Planned",
         "release_type": "General availability"
-      },
-      {
-        "active": true,
-        "blog_title": "Benchmarking Dataflow Gen2: Faster data transformation at lower cost",
-        "blog_url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Benchmarking-Dataflow-Gen2-Faster-data-transformation-at-lower/ba-p/5189072",
-        "feature_description": "Partitioned Compute is a capability of Dataflow Gen2 that enables parts of a dataflow to run in parallel, reducing the time to finish its evaluations.Partitioned compute targets scenarios where the Dataflow engine can efficiently fold operations that can partition the data source and process each partition in parallel. For example, in a scenario where you're connecting to multiple files stored in an Azure Data Lake Storage Gen2, you can partition the list of files from your source, efficiently retrieve the partitioned list of files using query folding, use the combine files experience, and process all files in parallel.By moving to GA, Partitioned Compute becomes a stable, supported foundation for performant and highly scalable data transformation in Fabric.",
-        "feature_description_html": "<p>Partitioned Compute is a capability of Dataflow Gen2 that enables parts of a dataflow to run in parallel, reducing the time to finish its evaluations.Partitioned compute targets scenarios where the Dataflow engine can efficiently fold operations that can partition the data source and process each partition in parallel. For example, in a scenario where you're connecting to multiple files stored in an Azure Data Lake Storage Gen2, you can partition the list of files from your source, efficiently retrieve the partitioned list of files using query folding, use the combine files experience, and process all files in parallel.</p>\n<p>By moving to GA, Partitioned Compute becomes a stable, supported foundation for performant and highly scalable data transformation in Fabric.</p>",
-        "feature_name": "Dataflows - Dataflows Gen2 Partitioned Compute",
-        "last_modified": "2026-10-28",
-        "product_id": "a821f83f-dbd6-ee11-9079-000d3a310f67",
-        "product_name": "Data Factory",
-        "release_date": "Q1 2027",
-        "release_item_id": "385260b0-5b07-ef11-9f89-000d3a34b75c",
-        "release_status": "Planned",
-        "release_type": "General availability"
       }
     ],
     "links": {
@@ -1519,7 +1519,7 @@
       "page": 1,
       "page_size": 100,
       "prev_page": null,
-      "total_items": 1149,
+      "total_items": 1150,
       "total_pages": 12
     }
   }

@@ -1,9 +1,106 @@
 {
-  "generatedAt": "2026-12-07T21:56:14.825Z",
+  "generatedAt": "2026-12-08T07:25:21.273Z",
   "sourceUrl": "https://www.fabric-gps.com/api/changelog?days=30",
-  "count": 79,
+  "count": 85,
   "changelog": {
     "days": [
+      {
+        "count": 7,
+        "date": "2026-12-08",
+        "items": [
+          {
+            "active": true,
+            "changed_columns": [
+              "Added to roadmap"
+            ],
+            "feature_name": "Dataflows - Multi-Turn Copilot",
+            "last_modified": "2026-12-08",
+            "product_name": "Data Factory",
+            "release_date": "Q4 2026",
+            "release_item_id": "f17f97e3-70c2-f111-aaad-70a8a5b194d8",
+            "release_status": "Shipped",
+            "release_type": "Public preview"
+          },
+          {
+            "active": true,
+            "changed_columns": [
+              "Release Status Planned -> Shipped"
+            ],
+            "feature_name": "Dataflows - New Data Destination: AWS S3",
+            "last_modified": "2026-12-08",
+            "product_name": "Data Factory",
+            "release_date": "Q4 2026",
+            "release_item_id": "1f2fe2c0-3535-f111-88b3-000d3a376c0f",
+            "release_status": "Shipped",
+            "release_type": "Public preview"
+          },
+          {
+            "active": true,
+            "changed_columns": [
+              "Release Status Planned -> Shipped"
+            ],
+            "feature_name": "Dataflows - New Destination: Google BigQuery",
+            "last_modified": "2026-12-08",
+            "product_name": "Data Factory",
+            "release_date": "Q4 2026",
+            "release_item_id": "8ea01c69-98a1-f111-b8db-0022480b837b",
+            "release_status": "Shipped",
+            "release_type": "Public preview"
+          },
+          {
+            "active": true,
+            "changed_columns": [
+              "Release Status Planned -> Shipped"
+            ],
+            "feature_name": "Dataflows - New Destination: HTML Document",
+            "last_modified": "2026-12-08",
+            "product_name": "Data Factory",
+            "release_date": "Q4 2026",
+            "release_item_id": "9cc12116-6ec2-f111-aaad-70a8a5b194d8",
+            "release_status": "Shipped",
+            "release_type": "Public preview"
+          },
+          {
+            "active": true,
+            "changed_columns": [
+              "Release Status Planned -> Shipped"
+            ],
+            "feature_name": "Dataflows - Send Email with HTML Formatting",
+            "last_modified": "2026-12-08",
+            "product_name": "Data Factory",
+            "release_date": "Q4 2026",
+            "release_item_id": "2650603c-6fc2-f111-aaad-70a8a5b194d8",
+            "release_status": "Shipped",
+            "release_type": "Public preview"
+          },
+          {
+            "active": true,
+            "changed_columns": [
+              "Release Status Planned -> Shipped"
+            ],
+            "feature_name": "Dataflows - Support for Mapping Data Flow transformations in Dataflow Gen2",
+            "last_modified": "2026-12-08",
+            "product_name": "Data Factory",
+            "release_date": "Q4 2026",
+            "release_item_id": "2f052713-3235-f111-88b4-6045bd006301",
+            "release_status": "Shipped",
+            "release_type": "General availability"
+          },
+          {
+            "active": true,
+            "changed_columns": [
+              "Release Status Planned -> Shipped"
+            ],
+            "feature_name": "Power Query - Browse SharePoint in Modern Get Data",
+            "last_modified": "2026-12-08",
+            "product_name": "Data Factory",
+            "release_date": "Q4 2026",
+            "release_item_id": "9f3c0884-71c2-f111-aaad-70a8a5b194d8",
+            "release_status": "Shipped",
+            "release_type": "Public preview"
+          }
+        ]
+      },
       {
         "count": 2,
         "date": "2026-12-07",
@@ -1119,27 +1216,8 @@
             "release_type": "General availability"
           }
         ]
-      },
-      {
-        "count": 1,
-        "date": "2026-11-07",
-        "items": [
-          {
-            "active": true,
-            "changed_columns": [
-              "Release Date 2026-09-30 -> 2027-06-30"
-            ],
-            "feature_name": "MLOps: model alias",
-            "last_modified": "2026-11-07",
-            "product_name": "Data Science",
-            "release_date": "Q2 2027",
-            "release_item_id": "761be85d-2358-f111-bec7-6045bd00f798",
-            "release_status": "Planned",
-            "release_type": "Public preview"
-          }
-        ]
       }
     ],
-    "total_items": 79
+    "total_items": 85
   }
 }

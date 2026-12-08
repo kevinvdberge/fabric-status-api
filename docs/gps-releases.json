@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T07:25:21.273Z",
+  "generatedAt": "2026-12-08T19:40:04.014Z",
   "sourceUrl": "https://www.fabric-gps.com/api/releases?page_size=100&sort=last_modified",
   "count": 100,
   "releases": {
@@ -741,8 +741,8 @@
       },
       {
         "active": true,
-        "blog_title": "Stream Azure IoT Hub Data into Fabric Eventstream for Email Alerting",
-        "blog_url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/stream-azure-iot-hub-data-into-fabric-eventstream-for-email-alerting/5172174",
+        "blog_title": "Azure Event Hubs shortcuts to Fabric eventstreams (Preview)",
+        "blog_url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Azure-Event-Hubs-shortcuts-to-Fabric-eventstreams-Preview/ba-p/5436803",
         "feature_description": "You can now shortcut an existing Azure Event Hub as a fully featured Eventstream, bringing your own hub into Fabric without rebuilding pipelines. The shortcut stream behaves like a native Eventstream, including processing and routing.With this capability, you can:- Connect an existing Event Hub to Fabric as an Eventstream.- Process shortcut hub data with Eventstream operators.- Route events to Fabric destinations without recreating sources.",
         "feature_description_html": "<p>You can now shortcut an existing Azure Event Hub as a fully featured Eventstream, bringing your own hub into Fabric without rebuilding pipelines. The shortcut stream behaves like a native Eventstream, including processing and routing.With this capability, you can:</p>\n<ul>\n<li>Connect an existing Event Hub to Fabric as an Eventstream.</li>\n<li>Process shortcut hub data with Eventstream operators.</li>\n<li>Route events to Fabric destinations without recreating sources.</li>\n</ul>",
         "feature_name": "Bring your own Eventhub to Fabric Eventstream",

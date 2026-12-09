@@ -1,9 +1,24 @@
 {
-  "generatedAt": "2026-12-08T19:40:04.014Z",
+  "generatedAt": "2026-12-09T04:18:49.122Z",
   "sourceUrl": "https://www.fabric-gps.com/api/releases?page_size=100&sort=last_modified",
   "count": 100,
   "releases": {
     "data": [
+      {
+        "active": true,
+        "blog_title": "Fabric Notebooks: Resources Folder Support in Git",
+        "blog_url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/fabric-notebooks-resources-folder-support-in-git/5172099",
+        "feature_description": "Modules and files stored in the Notebook Resource folder can now be committed to Git and published through Deployment Pipelines.",
+        "feature_description_html": "<p>Modules and files stored in the Notebook Resource folder can now be committed to Git and published through Deployment Pipelines.</p>",
+        "feature_name": "CI/CD: notebook resources in git and deployment pipeline and support for API",
+        "last_modified": "2026-12-09",
+        "product_id": "a731518f-36ca-ee11-9079-000d3a341a60",
+        "product_name": "Data Engineering",
+        "release_date": "Q1 2027",
+        "release_item_id": "f4f6862a-e001-f111-8406-6045bd00f798",
+        "release_status": "Planned",
+        "release_type": "Public preview"
+      },
       {
         "active": true,
         "blog_title": "AI-powered development with Fabric Data Factory – ingest, transform and understand your data with Copilot",
@@ -228,21 +243,6 @@
         "release_item_id": "5cd4b9a0-1322-f011-998a-0022480939f0",
         "release_status": "Planned",
         "release_type": "General availability"
-      },
-      {
-        "active": true,
-        "blog_title": "Fabric Notebooks: Resources Folder Support in Git",
-        "blog_url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/fabric-notebooks-resources-folder-support-in-git/5172099",
-        "feature_description": "Modules and files stored in the Notebook Resource folder can now be committed to Git and published through Deployment Pipelines.",
-        "feature_description_html": "<p>Modules and files stored in the Notebook Resource folder can now be committed to Git and published through Deployment Pipelines.</p>",
-        "feature_name": "CI/CD: notebook resources in git and deployment pipeline and support for API",
-        "last_modified": "2026-12-02",
-        "product_id": "a731518f-36ca-ee11-9079-000d3a341a60",
-        "product_name": "Data Engineering",
-        "release_date": "Q4 2026",
-        "release_item_id": "f4f6862a-e001-f111-8406-6045bd00f798",
-        "release_status": "Planned",
-        "release_type": "Public preview"
       },
       {
         "active": true,

@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09T04:18:49.122Z",
+  "generatedAt": "2026-12-09T18:12:45.193Z",
   "sourceUrl": "https://www.fabric-gps.com/api/changelog?days=30",
-  "count": 85,
+  "count": 86,
   "changelog": {
     "days": [
       {
-        "count": 1,
+        "count": 2,
         "date": "2026-12-09",
         "items": [
           {
@@ -20,6 +20,19 @@
             "release_item_id": "f4f6862a-e001-f111-8406-6045bd00f798",
             "release_status": "Planned",
             "release_type": "Public preview"
+          },
+          {
+            "active": true,
+            "changed_columns": [
+              "Release Status Planned -> Shipped"
+            ],
+            "feature_name": "Dataflows - New Destination: PostgreSQL",
+            "last_modified": "2026-12-09",
+            "product_name": "Data Factory",
+            "release_date": "Q4 2026",
+            "release_item_id": "7a722b30-6dc2-f111-aaad-70a8a5b194d8",
+            "release_status": "Shipped",
+            "release_type": "General availability"
           }
         ]
       },
@@ -1224,6 +1237,6 @@
         ]
       }
     ],
-    "total_items": 85
+    "total_items": 86
   }
 }

@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09T18:12:45.193Z",
+  "generatedAt": "2026-12-10T07:38:03.673Z",
   "sourceUrl": "https://www.fabric-gps.com/api/changelog?days=30",
-  "count": 86,
+  "count": 87,
   "changelog": {
     "days": [
       {
-        "count": 2,
+        "count": 3,
         "date": "2026-12-09",
         "items": [
           {
@@ -33,6 +33,19 @@
             "release_item_id": "7a722b30-6dc2-f111-aaad-70a8a5b194d8",
             "release_status": "Shipped",
             "release_type": "General availability"
+          },
+          {
+            "active": true,
+            "changed_columns": [
+              "Release Date 2026-12-31 -> 2027-03-31"
+            ],
+            "feature_name": "Lakehouse Delta table change feed connector for Eventstream",
+            "last_modified": "2026-12-09",
+            "product_name": "Real-Time Intelligence",
+            "release_date": "Q1 2027",
+            "release_item_id": "409987af-d649-f111-bec7-6045bd00f506",
+            "release_status": "Planned",
+            "release_type": "Public preview"
           }
         ]
       },
@@ -1237,6 +1250,6 @@
         ]
       }
     ],
-    "total_items": 86
+    "total_items": 87
   }
 }

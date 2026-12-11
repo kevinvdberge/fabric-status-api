@@ -1,9 +1,22 @@
 {
-  "generatedAt": "2026-12-10T07:38:03.647Z",
+  "generatedAt": "2026-12-11T00:41:30.821Z",
   "sourceUrl": "https://support.fabric.microsoft.com/support/",
   "supportLevel": "Unofficial public Microsoft Fabric status mirror based on HTML scraping",
-  "count": 257,
+  "count": 258,
   "resolved": [
+    {
+      "type": "resolved",
+      "serviceNotificationId": "b7c67b3f-acf4-f111-84e9-6045bd03380c",
+      "serviceStatus": "",
+      "region": "UK South",
+      "reportedRaw": "12/10/2026 6:48:23 AM",
+      "reportedAt": "2026-12-10T06:48:23.000Z",
+      "resolvedRaw": "12/10/2026 7:30:46 AM",
+      "resolvedAt": "2026-12-10T07:30:46.000Z",
+      "detailsHtml": "<div class=\"ck-content\" data-wrapper=\"true\" dir=\"ltr\" style=\"--ck-image-style-spacing: 1.5em; --ck-inline-image-style-spacing: calc(var(--ck-image-style-spacing) / 2); font-family: Segoe UI; font-size: 11pt;\"><p style=\"margin: 0; text-align: start;\" dir=\"ltr\"><span style=\"background-color:rgb(255,255,255);color:rgba(0,0,0,0.9);font-family:\"Segoe UI VSS (Regular)\", \"Segoe UI\", -apple-system, BlinkMacSystemFont, Roboto, \"Helvetica Neue\", Helvetica, Ubuntu, Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\";font-size:15px;\"><span style=\"display:inline !important;float:none;font-style:normal;font-weight:400;letter-spacing:normal;text-align:left;text-indent:0px;text-transform:none;white-space:normal;word-spacing:0px;\">Fabric customers in UK South may experience </span></span><span data-teams=\"true\">failed semantic model refreshes, resulting in delayed data availability</span><span style=\"background-color:rgb(255,255,255);color:rgba(0,0,0,0.9);font-family:\"Segoe UI VSS (Regular)\", \"Segoe UI\", -apple-system, BlinkMacSystemFont, Roboto, \"Helvetica Neue\", Helvetica, Ubuntu, Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\";font-size:15px;\"><span style=\"display:inline !important;float:none;font-style:normal;font-weight:400;letter-spacing:normal;text-align:left;text-indent:0px;text-transform:none;white-space:normal;word-spacing:0px;\">. Engineers are investigating the issue and an update will be provided soon.</span></span></p></div>",
+      "detailsText": "Fabric customers in UK South may experience failed semantic model refreshes, resulting in delayed data availability . Engineers are investigating the issue and an update will be provided soon.",
+      "hash": "30c60bc110d56e57be574cde1558858c76783e9ad0445e27641a5b07edfad3f0"
+    },
     {
       "type": "resolved",
       "serviceNotificationId": "7b3612e6-aaf2-f111-84e9-6045bd0330a4",

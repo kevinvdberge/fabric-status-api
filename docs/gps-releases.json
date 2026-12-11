@@ -1,9 +1,39 @@
 {
-  "generatedAt": "2026-12-11T00:41:30.858Z",
+  "generatedAt": "2026-12-11T15:49:16.009Z",
   "sourceUrl": "https://www.fabric-gps.com/api/releases?page_size=100&sort=last_modified",
   "count": 100,
   "releases": {
     "data": [
+      {
+        "active": true,
+        "blog_title": "New Eventstream sources: MQTT, Solace PubSub+, Azure Data Explorer, Weather & Azure Event Grid",
+        "blog_url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/new-eventstream-sources-mqtt-solace-pubsub-azure-data-explorer-weather--azure-ev/5172843",
+        "feature_description": "Eventstream now supports a Java Message Service source connector, extending coverage to another widely used message broker type. Teams running JMS brokers can stream those messages into Microsoft Fabric for real-time analytics.With this capability, you can:- Connect Eventstream to Java Message Service brokers.- Stream JMS messages into Fabric destinations.- Process broker data with no-code operators or SQL operators.",
+        "feature_description_html": "<p>Eventstream now supports a Java Message Service source connector, extending coverage to another widely used message broker type. Teams running JMS brokers can stream those messages into Microsoft Fabric for real-time analytics.With this capability, you can:</p>\n<ul>\n<li>Connect Eventstream to Java Message Service brokers.</li>\n<li>Stream JMS messages into Fabric destinations.</li>\n<li>Process broker data with no-code operators or SQL operators.</li>\n</ul>",
+        "feature_name": "JMS Eventstream connector",
+        "last_modified": "2026-12-11",
+        "product_id": "58cb90aa-4203-ef11-a1fd-000d3a36eea4",
+        "product_name": "Real-Time Intelligence",
+        "release_date": "Q2 2027",
+        "release_item_id": "eb22e174-8e3f-f111-88b5-6045bd00f798",
+        "release_status": "Planned",
+        "release_type": "Public preview"
+      },
+      {
+        "active": true,
+        "blog_title": null,
+        "blog_url": null,
+        "feature_description": "Eventstream offers a JDBC source connector, letting you stream from databases that expose a JDBC interface.With this capability, you can:- Stream data from JDBC-compatible databases into Eventstream.- Customize the open-source connector for specialized sources.",
+        "feature_description_html": "<p>Eventstream offers a JDBC source connector, letting you stream from databases that expose a JDBC interface.With this capability, you can:</p>\n<ul>\n<li>Stream data from JDBC-compatible databases into Eventstream.</li>\n<li>Customize the open-source connector for specialized sources.</li>\n</ul>",
+        "feature_name": "JDBC source connector for Eventstream",
+        "last_modified": "2026-12-11",
+        "product_id": "58cb90aa-4203-ef11-a1fd-000d3a36eea4",
+        "product_name": "Real-Time Intelligence",
+        "release_date": "Q2 2027",
+        "release_item_id": "6457e054-8d3f-f111-88b5-6045bd00f798",
+        "release_status": "Planned",
+        "release_type": "Public preview"
+      },
       {
         "active": true,
         "blog_title": "Fabric Notebooks: Resources Folder Support in Git",
@@ -1471,36 +1501,6 @@
         "product_name": "Real-Time Intelligence",
         "release_date": "Q1 2027",
         "release_item_id": "76968352-9a41-f111-88b5-002248085b3f",
-        "release_status": "Planned",
-        "release_type": "General availability"
-      },
-      {
-        "active": true,
-        "blog_title": "Build agent with AI for Data Agent (Preview)",
-        "blog_url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Build-agent-with-AI-for-Data-Agent-Preview/ba-p/5351116",
-        "feature_description": "Build Agent with AI Mode file support lets users upload existing text-based business context such as documentation, glossaries, process guides, and data dictionaries, so Creator Agent can use it to generate more complete and accurate Data Agent configurations. This reduces repetitive setup work by allowing users to reuse knowledge that already exists in files, rather than manually recreating that context through long chat interactions.",
-        "feature_description_html": "<p>Build Agent with AI Mode file support lets users upload existing text-based business context such as documentation, glossaries, process guides, and data dictionaries, so Creator Agent can use it to generate more complete and accurate Data Agent configurations. This reduces repetitive setup work by allowing users to reuse knowledge that already exists in files, rather than manually recreating that context through long chat interactions.</p>",
-        "feature_name": "Build Agent with AI Mode Supports Files as Context",
-        "last_modified": "2026-10-29",
-        "product_id": "951b64e0-a663-f111-a826-6045bd00f798",
-        "product_name": "Conversational Analytics",
-        "release_date": "Q1 2027",
-        "release_item_id": "54678565-fb68-f111-a826-6045bd0066ad",
-        "release_status": "Planned",
-        "release_type": "Public preview"
-      },
-      {
-        "active": true,
-        "blog_title": "Bringing together Fabric Real-time Intelligence, Notebook and Spark Structured Streaming (Preview)",
-        "blog_url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/bringing-together-fabric-real-time-intelligence-notebook-and-spark-structured-st/5172339",
-        "feature_description": "Eventstream now integrates with Fabric Spark, letting data engineers and scientists consume and process stream data in notebooks and Spark jobs. This unifies real-time intelligence with Spark in a single end-to-end experience.With this capability, you can:- Discover and consume Eventstream data directly from Fabric notebooks.- Process streaming data with Spark Structured Streaming jobs.- Build real-time analytics and AI applications on live event data.",
-        "feature_description_html": "<p>Eventstream now integrates with Fabric Spark, letting data engineers and scientists consume and process stream data in notebooks and Spark jobs. This unifies real-time intelligence with Spark in a single end-to-end experience.With this capability, you can:</p>\n<ul>\n<li>Discover and consume Eventstream data directly from Fabric notebooks.</li>\n<li>Process streaming data with Spark Structured Streaming jobs.</li>\n<li>Build real-time analytics and AI applications on live event data.</li>\n</ul>",
-        "feature_name": "Easily use Spark Structured Streaming with Fabric Eventstream",
-        "last_modified": "2026-10-29",
-        "product_id": "58cb90aa-4203-ef11-a1fd-000d3a36eea4",
-        "product_name": "Real-Time Intelligence",
-        "release_date": "Q1 2027",
-        "release_item_id": "294ed21d-9d41-f111-88b5-002248085b3f",
         "release_status": "Planned",
         "release_type": "General availability"
       }

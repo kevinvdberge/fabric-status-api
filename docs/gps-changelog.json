@@ -1,9 +1,80 @@
 {
-  "generatedAt": "2026-12-11T15:49:16.009Z",
+  "generatedAt": "2026-12-12T08:00:22.269Z",
   "sourceUrl": "https://www.fabric-gps.com/api/changelog?days=30",
-  "count": 79,
+  "count": 81,
   "changelog": {
     "days": [
+      {
+        "count": 5,
+        "date": "2026-12-12",
+        "items": [
+          {
+            "active": false,
+            "changed_columns": [
+              "Removed from Roadmap"
+            ],
+            "feature_name": "Anomaly Detection Events in Real-Time Hub",
+            "last_modified": "2026-12-12",
+            "product_name": "Real-Time Intelligence",
+            "release_date": "Q1 2027",
+            "release_item_id": "02b2d2a5-ecc0-f011-bbd3-6045bd05dd14",
+            "release_status": "Planned",
+            "release_type": "General availability"
+          },
+          {
+            "active": false,
+            "changed_columns": [
+              "Removed from Roadmap"
+            ],
+            "feature_name": "Business events selector when publishing events from Notebook",
+            "last_modified": "2026-12-12",
+            "product_name": "Real-Time Intelligence",
+            "release_date": "Q1 2027",
+            "release_item_id": "766d62fa-d63d-f111-88b5-6045bd0a8ec1",
+            "release_status": "Planned",
+            "release_type": "General availability"
+          },
+          {
+            "active": true,
+            "changed_columns": [
+              "Semester 2026 Wave 1 (Rubidium) (Public) -> FY27 Q3 (Jan-Mar 2027) [Public]"
+            ],
+            "feature_name": "DeltaFlow: Analytics ready CDC feed processing in Eventstream",
+            "last_modified": "2026-12-12",
+            "product_name": "Real-Time Intelligence",
+            "release_date": "Q1 2027",
+            "release_item_id": "76968352-9a41-f111-88b5-002248085b3f",
+            "release_status": "Planned",
+            "release_type": "General availability"
+          },
+          {
+            "active": false,
+            "changed_columns": [
+              "Removed from Roadmap"
+            ],
+            "feature_name": "Notebook as a Business Events Publisher from Real-Time Hub",
+            "last_modified": "2026-12-12",
+            "product_name": "Real-Time Intelligence",
+            "release_date": "Q1 2027",
+            "release_item_id": "aa858b30-d73d-f111-88b5-6045bd0a8ec1",
+            "release_status": "Planned",
+            "release_type": "General availability"
+          },
+          {
+            "active": true,
+            "changed_columns": [
+              "Added to roadmap"
+            ],
+            "feature_name": "Unify schematized and untyped event processing with Schema-aware Eventstreams",
+            "last_modified": "2026-12-12",
+            "product_name": "Real-Time Intelligence",
+            "release_date": "Q1 2027",
+            "release_item_id": "8b67aadc-d4f5-f111-84e9-6045bd03380c",
+            "release_status": "Planned",
+            "release_type": "General availability"
+          }
+        ]
+      },
       {
         "count": 2,
         "date": "2026-12-11",
@@ -269,7 +340,7 @@
         ]
       },
       {
-        "count": 10,
+        "count": 8,
         "date": "2026-12-02",
         "items": [
           {
@@ -364,32 +435,6 @@
             "release_date": "Q4 2026",
             "release_item_id": "c6846700-9e3e-f111-88b5-6045bd0066ad",
             "release_status": "Shipped",
-            "release_type": "General availability"
-          },
-          {
-            "active": true,
-            "changed_columns": [
-              "Release Date 2026-12-31 -> 2027-03-31"
-            ],
-            "feature_name": "Business events selector when publishing events from Notebook",
-            "last_modified": "2026-12-02",
-            "product_name": "Real-Time Intelligence",
-            "release_date": "Q1 2027",
-            "release_item_id": "766d62fa-d63d-f111-88b5-6045bd0a8ec1",
-            "release_status": "Planned",
-            "release_type": "General availability"
-          },
-          {
-            "active": true,
-            "changed_columns": [
-              "Release Date 2026-12-31 -> 2027-03-31"
-            ],
-            "feature_name": "Notebook as a Business Events Publisher from Real-Time Hub",
-            "last_modified": "2026-12-02",
-            "product_name": "Real-Time Intelligence",
-            "release_date": "Q1 2027",
-            "release_item_id": "aa858b30-d73d-f111-88b5-6045bd0a8ec1",
-            "release_status": "Planned",
             "release_type": "General availability"
           },
           {
@@ -1124,27 +1169,8 @@
             "release_type": "Public preview"
           }
         ]
-      },
-      {
-        "count": 1,
-        "date": "2026-11-11",
-        "items": [
-          {
-            "active": true,
-            "changed_columns": [
-              "Release Status Planned -> Shipped"
-            ],
-            "feature_name": "Optimized Truncate or DELETE all data in a table",
-            "last_modified": "2026-11-11",
-            "product_name": "Data Warehouse",
-            "release_date": "Q4 2026",
-            "release_item_id": "bfd72f56-e13c-f111-88b5-6045bd0a886d",
-            "release_status": "Shipped",
-            "release_type": "General availability"
-          }
-        ]
       }
     ],
-    "total_items": 79
+    "total_items": 81
   }
 }

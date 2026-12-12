@@ -1,9 +1,22 @@
 {
-  "generatedAt": "2026-12-11T15:49:15.974Z",
+  "generatedAt": "2026-12-12T08:00:22.227Z",
   "sourceUrl": "https://support.fabric.microsoft.com/support/",
   "supportLevel": "Unofficial public Microsoft Fabric status mirror based on HTML scraping",
-  "count": 259,
+  "count": 260,
   "resolved": [
+    {
+      "type": "resolved",
+      "serviceNotificationId": "49f90781-8cf5-f111-84e9-6045bd033e10",
+      "serviceStatus": "",
+      "region": "Central US",
+      "reportedRaw": "12/11/2026 9:51:46 AM",
+      "reportedAt": "2026-12-11T09:51:46.000Z",
+      "resolvedRaw": "12/11/2026 11:12:18 AM",
+      "resolvedAt": "2026-12-11T11:12:18.000Z",
+      "detailsHtml": "<div class=\"ck-content\" data-wrapper=\"true\" dir=\"ltr\" style=\"--ck-image-style-spacing: 1.5em; --ck-inline-image-style-spacing: calc(var(--ck-image-style-spacing) / 2); font-family: Segoe UI; font-size: 11pt;\"><p style=\"margin: 0; text-align: start;\" dir=\"ltr\">Fabric customers in Central US may experience issues submitting spark jobs and notebook operations. Engineers are investigating and an update will be provided soon.</p></div>",
+      "detailsText": "Fabric customers in Central US may experience issues submitting spark jobs and notebook operations. Engineers are investigating and an update will be provided soon.",
+      "hash": "75d01e761a5d2a2e99450c0c918bc8cf98fdb1b15d32c21d291e9ae3bf1afca0"
+    },
     {
       "type": "resolved",
       "serviceNotificationId": "3a7a24f0-4cf5-f111-84e9-6045bd033e76",

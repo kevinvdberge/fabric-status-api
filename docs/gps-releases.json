@@ -1,9 +1,39 @@
 {
-  "generatedAt": "2026-12-11T15:49:16.009Z",
+  "generatedAt": "2026-12-12T08:00:22.269Z",
   "sourceUrl": "https://www.fabric-gps.com/api/releases?page_size=100&sort=last_modified",
   "count": 100,
   "releases": {
     "data": [
+      {
+        "active": true,
+        "blog_title": "Explore and process multiple event types with Schema-aware Fabric Eventstreams (Preview)",
+        "blog_url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Explore-and-process-multiple-event-types-with-Schema-aware/ba-p/5376384",
+        "feature_description": "",
+        "feature_description_html": "<p>No description available.</p>",
+        "feature_name": "Unify schematized and untyped event processing with Schema-aware Eventstreams",
+        "last_modified": "2026-12-12",
+        "product_id": "58cb90aa-4203-ef11-a1fd-000d3a36eea4",
+        "product_name": "Real-Time Intelligence",
+        "release_date": "Q1 2027",
+        "release_item_id": "8b67aadc-d4f5-f111-84e9-6045bd03380c",
+        "release_status": "Planned",
+        "release_type": "General availability"
+      },
+      {
+        "active": true,
+        "blog_title": "Building real-time, event-driven applications with Database CDC feeds and Fabric Eventstreams DeltaFlow (Preview)",
+        "blog_url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/building-real-time-event-driven-applications-with-database-cdc-feeds-and-fabric-/5172193",
+        "feature_description": "Eventstream now makes change data capture (CDC) feeds analytics ready by automatically turning raw change events into structured tables. Developers and analysts can work with change data as if it were regular tables, without interpreting complex CDC semantics. This speeds the development of operational dashboards, event-driven applications, and real-time analytics.With this capability, you can:- Convert raw change events into tables that match the source schema.- Build dashboards and event-driven applications on change data quickly.- React to source changes instantly with minimal setup and maintenance.",
+        "feature_description_html": "<p>Eventstream now makes change data capture (CDC) feeds analytics ready by automatically turning raw change events into structured tables. Developers and analysts can work with change data as if it were regular tables, without interpreting complex CDC semantics. This speeds the development of operational dashboards, event-driven applications, and real-time analytics.With this capability, you can:</p>\n<ul>\n<li>Convert raw change events into tables that match the source schema.</li>\n<li>Build dashboards and event-driven applications on change data quickly.</li>\n<li>React to source changes instantly with minimal setup and maintenance.</li>\n</ul>",
+        "feature_name": "DeltaFlow: Analytics ready CDC feed processing in Eventstream",
+        "last_modified": "2026-12-12",
+        "product_id": "58cb90aa-4203-ef11-a1fd-000d3a36eea4",
+        "product_name": "Real-Time Intelligence",
+        "release_date": "Q1 2027",
+        "release_item_id": "76968352-9a41-f111-88b5-002248085b3f",
+        "release_status": "Planned",
+        "release_type": "General availability"
+      },
       {
         "active": true,
         "blog_title": "New Eventstream sources: MQTT, Solace PubSub+, Azure Data Explorer, Weather & Azure Event Grid",
@@ -258,36 +288,6 @@
         "release_item_id": "dc64604a-d948-f111-bec7-6045bd0a8ec1",
         "release_status": "Shipped",
         "release_type": "Public preview"
-      },
-      {
-        "active": true,
-        "blog_title": "Fabric Eventstream can now publish Business Events (Preview)",
-        "blog_url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Fabric-Eventstream-can-now-publish-Business-Events-Preview/ba-p/5180050",
-        "feature_description": "**Notebook as a Business Events Publisher from Real-Time Hub****Overview**Enable users to generate and publish Business Events directly from Notebooks using guided experiences in Real-Time hub--combining data exploration, custom logic, and event emission in a single workflow.**Key Capabilities*** Notebook Publisher Creation from Real-Time Hub: Launch and configure Notebooks directly from Real-Time hub to publish Business Events without leaving the experience.* Dynamic Code Generation for Event Publishing: Auto-generate starter code to publish Business Events, reducing setup effort and accelerating development.* Custom Logic + Event Emission: Combine data processing, analytics, and Business Event publishing within a single Notebook workflow.* Schema-Aligned Event Publishing: Use predefined Business Event schemas to ensure published events are consistent and interoperable across the ecosystem.* Integrated Developer Experience: Seamlessly iterate, test, and trigger Business Events from within the Notebook environment.",
-        "feature_description_html": "<p><strong>Overview</strong></p>\n<p>Enable users to generate and publish Business Events directly from Notebooks using guided experiences in Real-Time hub--combining data exploration, custom logic, and event emission in a single workflow.</p>\n<p><strong>Key Capabilities</strong></p>\n<ul>\n<li>Notebook Publisher Creation from Real-Time Hub: Launch and configure Notebooks directly from Real-Time hub to publish Business Events without leaving the experience.</li>\n<li>Dynamic Code Generation for Event Publishing: Auto-generate starter code to publish Business Events, reducing setup effort and accelerating development.</li>\n<li>Custom Logic + Event Emission: Combine data processing, analytics, and Business Event publishing within a single Notebook workflow.</li>\n<li>Schema-Aligned Event Publishing: Use predefined Business Event schemas to ensure published events are consistent and interoperable across the ecosystem.</li>\n<li>Integrated Developer Experience: Seamlessly iterate, test, and trigger Business Events from within the Notebook environment.</li>\n</ul>",
-        "feature_name": "Notebook as a Business Events Publisher from Real-Time Hub",
-        "last_modified": "2026-12-02",
-        "product_id": "58cb90aa-4203-ef11-a1fd-000d3a36eea4",
-        "product_name": "Real-Time Intelligence",
-        "release_date": "Q1 2027",
-        "release_item_id": "aa858b30-d73d-f111-88b5-6045bd0a8ec1",
-        "release_status": "Planned",
-        "release_type": "General availability"
-      },
-      {
-        "active": true,
-        "blog_title": "Publishing Business Events from Fabric workloads",
-        "blog_url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Publishing-Business-Events-from-Fabric-workloads/ba-p/5359124",
-        "feature_description": "**Business Events Selection from Notebook to Create Dynamic Publishing Code****Overview**Enable users to select Business Events directly from within Notebooks and automatically generate publishing code--bridging schema discovery with code-first development in a seamless, guided workflow.**Key Capabilities*** Inline Business Events Selection in Notebook: Browse and select Business Events schemas directly from within the Notebook environment, without switching context.* Dynamic Code Generation: Automatically generate publishing code based on the selected Business Event schema--reducing manual setup and errors.* Schema-Driven Development Experience: Ensure generated code aligns with standardized Business Event definitions, enforcing consistency across publishers.* Pre-configured Publishing Logic: Provide ready-to-run code templates for emitting Business Events, including connection setup and payload structure.* Seamless Edit-and-Run Workflow: Allow users to customize, test, and execute event publishing logic interactively within the Notebook.",
-        "feature_description_html": "<p><strong>Business Events Selection from Notebook to Create Dynamic Publishing Code</strong></p>\n<p><strong>Overview</strong></p>\n<p>Enable users to select Business Events directly from within Notebooks and automatically generate publishing code--bridging schema discovery with code-first development in a seamless, guided workflow.</p>\n<p><strong>Key Capabilities</strong></p>\n<ul>\n<li>Inline Business Events Selection in Notebook: Browse and select Business Events schemas directly from within the Notebook environment, without switching context.</li>\n<li>Dynamic Code Generation: Automatically generate publishing code based on the selected Business Event schema--reducing manual setup and errors.</li>\n<li>Schema-Driven Development Experience: Ensure generated code aligns with standardized Business Event definitions, enforcing consistency across publishers.</li>\n<li>Pre-configured Publishing Logic: Provide ready-to-run code templates for emitting Business Events, including connection setup and payload structure.</li>\n<li>Seamless Edit-and-Run Workflow: Allow users to customize, test, and execute event publishing logic interactively within the Notebook.</li>\n</ul>",
-        "feature_name": "Business events selector when publishing events from Notebook",
-        "last_modified": "2026-12-02",
-        "product_id": "58cb90aa-4203-ef11-a1fd-000d3a36eea4",
-        "product_name": "Real-Time Intelligence",
-        "release_date": "Q1 2027",
-        "release_item_id": "766d62fa-d63d-f111-88b5-6045bd0a8ec1",
-        "release_status": "Planned",
-        "release_type": "General availability"
       },
       {
         "active": true,
@@ -1491,18 +1491,18 @@
       },
       {
         "active": true,
-        "blog_title": "Building real-time, event-driven applications with Database CDC feeds and Fabric Eventstreams DeltaFlow (Preview)",
-        "blog_url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/building-real-time-event-driven-applications-with-database-cdc-feeds-and-fabric-/5172193",
-        "feature_description": "Eventstream now makes change data capture (CDC) feeds analytics ready by automatically turning raw change events into structured tables. Developers and analysts can work with change data as if it were regular tables, without interpreting complex CDC semantics. This speeds the development of operational dashboards, event-driven applications, and real-time analytics.With this capability, you can:- Convert raw change events into tables that match the source schema.- Build dashboards and event-driven applications on change data quickly.- React to source changes instantly with minimal setup and maintenance.",
-        "feature_description_html": "<p>Eventstream now makes change data capture (CDC) feeds analytics ready by automatically turning raw change events into structured tables. Developers and analysts can work with change data as if it were regular tables, without interpreting complex CDC semantics. This speeds the development of operational dashboards, event-driven applications, and real-time analytics.With this capability, you can:</p>\n<ul>\n<li>Convert raw change events into tables that match the source schema.</li>\n<li>Build dashboards and event-driven applications on change data quickly.</li>\n<li>React to source changes instantly with minimal setup and maintenance.</li>\n</ul>",
-        "feature_name": "DeltaFlow: Analytics ready CDC feed processing in Eventstream",
+        "blog_title": "Build agent with AI for Data Agent (Preview)",
+        "blog_url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Build-agent-with-AI-for-Data-Agent-Preview/ba-p/5351116",
+        "feature_description": "Build Agent with AI Mode file support lets users upload existing text-based business context such as documentation, glossaries, process guides, and data dictionaries, so Creator Agent can use it to generate more complete and accurate Data Agent configurations. This reduces repetitive setup work by allowing users to reuse knowledge that already exists in files, rather than manually recreating that context through long chat interactions.",
+        "feature_description_html": "<p>Build Agent with AI Mode file support lets users upload existing text-based business context such as documentation, glossaries, process guides, and data dictionaries, so Creator Agent can use it to generate more complete and accurate Data Agent configurations. This reduces repetitive setup work by allowing users to reuse knowledge that already exists in files, rather than manually recreating that context through long chat interactions.</p>",
+        "feature_name": "Build Agent with AI Mode Supports Files as Context",
         "last_modified": "2026-10-29",
-        "product_id": "58cb90aa-4203-ef11-a1fd-000d3a36eea4",
-        "product_name": "Real-Time Intelligence",
+        "product_id": "951b64e0-a663-f111-a826-6045bd00f798",
+        "product_name": "Conversational Analytics",
         "release_date": "Q1 2027",
-        "release_item_id": "76968352-9a41-f111-88b5-002248085b3f",
+        "release_item_id": "54678565-fb68-f111-a826-6045bd0066ad",
         "release_status": "Planned",
-        "release_type": "General availability"
+        "release_type": "Public preview"
       }
     ],
     "links": {
@@ -1519,7 +1519,7 @@
       "page": 1,
       "page_size": 100,
       "prev_page": null,
-      "total_items": 1151,
+      "total_items": 1149,
       "total_pages": 12
     }
   }

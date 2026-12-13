@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-12T08:00:22.227Z",
+  "generatedAt": "2026-12-13T00:06:02.848Z",
   "sourceUrl": "https://support.fabric.microsoft.com/support/",
   "supportLevel": "Unofficial public Microsoft Fabric status mirror based on HTML scraping",
   "counts": {
     "active": 1,
-    "resolved": 260,
-    "total": 261
+    "resolved": 261,
+    "total": 262
   },
   "summary": {
     "activeIncidents": 1,
-    "resolvedIncidents": 260,
+    "resolvedIncidents": 261,
     "hasActive": true
   },
   "active": [
@@ -28,6 +28,19 @@
     }
   ],
   "resolved": [
+    {
+      "type": "resolved",
+      "serviceNotificationId": "89741e07-02f6-f111-a2ce-000d3a3442b7",
+      "serviceStatus": "",
+      "region": "Central US",
+      "reportedRaw": "12/11/2026 11:57:47 PM",
+      "reportedAt": "2026-12-11T23:57:47.000Z",
+      "resolvedRaw": "12/12/2026 3:50:27 AM",
+      "resolvedAt": "2026-12-12T03:50:27.000Z",
+      "detailsHtml": "<div class=\"ck-content\" data-wrapper=\"true\" dir=\"ltr\" style=\"--ck-image-style-spacing: 1.5em; --ck-inline-image-style-spacing: calc(var(--ck-image-style-spacing) / 2); font-family: Segoe UI; font-size: 11pt;\"><p style=\"margin: 0; text-align: start;\" dir=\"ltr\">Fabric customers with capacities located in South Central US region might have experienced issues while performing control plane operations like pausing, deleting, etc.</p></div>",
+      "detailsText": "Fabric customers with capacities located in South Central US region might have experienced issues while performing control plane operations like pausing, deleting, etc.",
+      "hash": "fb2b3d14d5e4942134c79674570f08cf496cbcb6dec61737c6006c78c6fbcb01"
+    },
     {
       "type": "resolved",
       "serviceNotificationId": "49f90781-8cf5-f111-84e9-6045bd033e10",

@@ -1,9 +1,28 @@
 {
-  "generatedAt": "2026-12-13T13:25:44.543Z",
+  "generatedAt": "2026-12-14T04:30:15.497Z",
   "sourceUrl": "https://www.fabric-gps.com/api/changelog?days=30",
   "count": 67,
   "changelog": {
     "days": [
+      {
+        "count": 1,
+        "date": "2026-12-14",
+        "items": [
+          {
+            "active": true,
+            "changed_columns": [
+              "Name Eventstream HTTP Connector GA -> Eventstream HTTP Connector"
+            ],
+            "feature_name": "Eventstream HTTP Connector",
+            "last_modified": "2026-12-14",
+            "product_name": "Real-Time Intelligence",
+            "release_date": "Q1 2027",
+            "release_item_id": "714d2deb-263e-f111-88b5-6045bd0066ad",
+            "release_status": "Planned",
+            "release_type": "General availability"
+          }
+        ]
+      },
       {
         "count": 5,
         "date": "2026-12-12",
@@ -957,26 +976,6 @@
             "product_name": "Real-Time Intelligence",
             "release_date": "Q2 2026",
             "release_item_id": "d9ba17dc-d73d-f111-88b5-6045bd0a8ec1",
-            "release_status": "Shipped",
-            "release_type": "Public preview"
-          }
-        ]
-      },
-      {
-        "count": 1,
-        "date": "2026-11-13",
-        "items": [
-          {
-            "active": true,
-            "changed_columns": [
-              "Release Status Planned -> Shipped",
-              "Description updated"
-            ],
-            "feature_name": "Microsoft Copilot in Power BI - Fabric",
-            "last_modified": "2026-11-13",
-            "product_name": "Conversational Analytics",
-            "release_date": "Q4 2026",
-            "release_item_id": "bd904fac-c7b2-f111-aaab-70a8a59cb78c",
             "release_status": "Shipped",
             "release_type": "Public preview"
           }

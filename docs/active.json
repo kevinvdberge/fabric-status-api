@@ -1,9 +1,22 @@
 {
-  "generatedAt": "2026-12-13T13:25:44.509Z",
+  "generatedAt": "2026-12-14T04:30:15.473Z",
   "sourceUrl": "https://support.fabric.microsoft.com/support/",
   "supportLevel": "Unofficial public Microsoft Fabric status mirror based on HTML scraping",
-  "count": 1,
+  "count": 2,
   "active": [
+    {
+      "type": "active",
+      "serviceNotificationId": "a390ffd3-34f7-f111-a2ce-000d3a3442b7",
+      "serviceStatus": "Degraded",
+      "region": "",
+      "reportedRaw": "12/13/2026 12:26:10 PM",
+      "reportedAt": "2026-12-13T12:26:10.000Z",
+      "resolvedRaw": "",
+      "resolvedAt": null,
+      "detailsHtml": "<div class=\"ck-content\" data-wrapper=\"true\" dir=\"ltr\" style=\"--ck-image-style-spacing: 1.5em; --ck-inline-image-style-spacing: calc(var(--ck-image-style-spacing) / 2); font-family: Segoe UI; font-size: 11pt;\"><p style=\"margin: 0; text-align: start;\" dir=\"ltr\">Fabric customers may experience issues with data plane operations and Notebook session acquisition in the service due to an ongoing storage issue. The mitigation has been determined and is under implementation, further information should be available by 2026-12-13 2000 PST. </p></div>",
+      "detailsText": "Fabric customers may experience issues with data plane operations and Notebook session acquisition in the service due to an ongoing storage issue. The mitigation has been determined and is under implementation, further information should be available by 2026-12-13 2000 PST.",
+      "hash": "b8bd2277f955d6e2421f0c8623d579b8324fabcb584230a8ea4c4eb9f4592292"
+    },
     {
       "type": "active",
       "serviceNotificationId": "70a47cf5-a1f5-f111-84e9-6045bd0330a4",

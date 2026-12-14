@@ -1,9 +1,24 @@
 {
-  "generatedAt": "2026-12-13T13:25:44.543Z",
+  "generatedAt": "2026-12-14T04:30:15.497Z",
   "sourceUrl": "https://www.fabric-gps.com/api/releases?page_size=100&sort=last_modified",
   "count": 100,
   "releases": {
     "data": [
+      {
+        "active": true,
+        "blog_title": "Supercharge your real-time data ingestion: What's new in Fabric Eventstream connectors",
+        "blog_url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Supercharge-your-real-time-data-ingestion-What-s-new-in-Fabric/ba-p/5260314",
+        "feature_description": "The Eventstream HTTP connector is generally available in Microsoft Fabric, enabling you to ingest data from external HTTP APIs into Eventstream for real-time processing and analytics.With this capability, you can:- Connect to supported external HTTP APIs to ingest data.- Process incoming data using Eventstream transformations.- Route data to supported destinations for analysis and action.",
+        "feature_description_html": "<p>The Eventstream HTTP connector is generally available in Microsoft Fabric, enabling you to ingest data from external HTTP APIs into Eventstream for real-time processing and analytics.With this capability, you can:</p>\n<ul>\n<li>Connect to supported external HTTP APIs to ingest data.</li>\n<li>Process incoming data using Eventstream transformations.</li>\n<li>Route data to supported destinations for analysis and action.</li>\n</ul>",
+        "feature_name": "Eventstream HTTP Connector",
+        "last_modified": "2026-12-14",
+        "product_id": "58cb90aa-4203-ef11-a1fd-000d3a36eea4",
+        "product_name": "Real-Time Intelligence",
+        "release_date": "Q1 2027",
+        "release_item_id": "714d2deb-263e-f111-88b5-6045bd0066ad",
+        "release_status": "Planned",
+        "release_type": "General availability"
+      },
       {
         "active": true,
         "blog_title": "Explore and process multiple event types with Schema-aware Fabric Eventstreams (Preview)",
@@ -1486,21 +1501,6 @@
         "product_name": "Data Warehouse",
         "release_date": "Q1 2027",
         "release_item_id": "ce7f2f21-9421-f011-9989-000d3a302e4a",
-        "release_status": "Planned",
-        "release_type": "Public preview"
-      },
-      {
-        "active": true,
-        "blog_title": "Build agent with AI for Data Agent (Preview)",
-        "blog_url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Build-agent-with-AI-for-Data-Agent-Preview/ba-p/5351116",
-        "feature_description": "Build Agent with AI Mode file support lets users upload existing text-based business context such as documentation, glossaries, process guides, and data dictionaries, so Creator Agent can use it to generate more complete and accurate Data Agent configurations. This reduces repetitive setup work by allowing users to reuse knowledge that already exists in files, rather than manually recreating that context through long chat interactions.",
-        "feature_description_html": "<p>Build Agent with AI Mode file support lets users upload existing text-based business context such as documentation, glossaries, process guides, and data dictionaries, so Creator Agent can use it to generate more complete and accurate Data Agent configurations. This reduces repetitive setup work by allowing users to reuse knowledge that already exists in files, rather than manually recreating that context through long chat interactions.</p>",
-        "feature_name": "Build Agent with AI Mode Supports Files as Context",
-        "last_modified": "2026-10-29",
-        "product_id": "951b64e0-a663-f111-a826-6045bd00f798",
-        "product_name": "Conversational Analytics",
-        "release_date": "Q1 2027",
-        "release_item_id": "54678565-fb68-f111-a826-6045bd0066ad",
         "release_status": "Planned",
         "release_type": "Public preview"
       }

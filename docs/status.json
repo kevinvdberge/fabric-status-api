@@ -1,46 +1,71 @@
 {
-  "generatedAt": "2026-12-14T04:30:15.473Z",
+  "generatedAt": "2026-12-14T21:39:43.012Z",
   "sourceUrl": "https://support.fabric.microsoft.com/support/",
   "supportLevel": "Unofficial public Microsoft Fabric status mirror based on HTML scraping",
   "counts": {
-    "active": 2,
-    "resolved": 261,
-    "total": 263
+    "active": 0,
+    "resolved": 265,
+    "total": 265
   },
   "summary": {
-    "activeIncidents": 2,
-    "resolvedIncidents": 261,
-    "hasActive": true
+    "activeIncidents": 0,
+    "resolvedIncidents": 265,
+    "hasActive": false
   },
-  "active": [
+  "active": [],
+  "resolved": [
     {
-      "type": "active",
+      "type": "resolved",
+      "serviceNotificationId": "b3003ed0-b3f7-f111-a2ce-000d3a3443dc",
+      "serviceStatus": "",
+      "region": "East US",
+      "reportedRaw": "12/14/2026 3:43:23 AM",
+      "reportedAt": "2026-12-14T03:43:23.000Z",
+      "resolvedRaw": "12/14/2026 5:10:00 AM",
+      "resolvedAt": "2026-12-14T05:10:00.000Z",
+      "detailsHtml": "<div class=\"ck-content\" data-wrapper=\"true\" dir=\"ltr\" style=\"--ck-image-style-spacing: 1.5em; --ck-inline-image-style-spacing: calc(var(--ck-image-style-spacing) / 2); font-family: Segoe UI; font-size: 11pt;\"><p style=\"margin: 0; text-align: start;\" dir=\"ltr\">Power BI Customers in East US A cluster may have experience issues and delays with refresh operations in service.</p></div>",
+      "detailsText": "Power BI Customers in East US A cluster may have experience issues and delays with refresh operations in service.",
+      "hash": "4bd7047ba7c4f46d7d9ced736aee94b8da16d12535772025d222bea488b5008f"
+    },
+    {
+      "type": "resolved",
+      "serviceNotificationId": "5d9d535e-88f7-f111-a2ce-000d3a344579",
+      "serviceStatus": "",
+      "region": "West US2",
+      "reportedRaw": "12/13/2026 10:33:15 PM",
+      "reportedAt": "2026-12-13T22:33:15.000Z",
+      "resolvedRaw": "12/13/2026 10:35:39 PM",
+      "resolvedAt": "2026-12-13T22:35:39.000Z",
+      "detailsHtml": "<div class=\"ck-content\" data-wrapper=\"true\" dir=\"ltr\" style=\"--ck-image-style-spacing: 1.5em; --ck-inline-image-style-spacing: calc(var(--ck-image-style-spacing) / 2); font-family: Segoe UI; font-size: 11pt;\"><p style=\"margin: 0in; text-align: start;\" lang=\"en-IN\" dir=\"ltr\"><span style=\"font-family:Calibri;font-size:11.0pt;\">Microsoft Fabric customers with tenants located in West US2 region may have experience issues with submitting Spark jobs, executing notebook operations, or rendering Python and R visuals due to ongoing Azure Storage outage.</span></p></div>",
+      "detailsText": "Microsoft Fabric customers with tenants located in West US2 region may have experience issues with submitting Spark jobs, executing notebook operations, or rendering Python and R visuals due to ongoing Azure Storage outage.",
+      "hash": "7421d06b995f82cbdcda88cb2dd5f71cf4019e5d0ed45bb84adce4bba2ea29b0"
+    },
+    {
+      "type": "resolved",
       "serviceNotificationId": "a390ffd3-34f7-f111-a2ce-000d3a3442b7",
-      "serviceStatus": "Degraded",
+      "serviceStatus": "",
       "region": "",
       "reportedRaw": "12/13/2026 12:26:10 PM",
       "reportedAt": "2026-12-13T12:26:10.000Z",
-      "resolvedRaw": "",
-      "resolvedAt": null,
-      "detailsHtml": "<div class=\"ck-content\" data-wrapper=\"true\" dir=\"ltr\" style=\"--ck-image-style-spacing: 1.5em; --ck-inline-image-style-spacing: calc(var(--ck-image-style-spacing) / 2); font-family: Segoe UI; font-size: 11pt;\"><p style=\"margin: 0; text-align: start;\" dir=\"ltr\">Fabric customers may experience issues with data plane operations and Notebook session acquisition in the service due to an ongoing storage issue. The mitigation has been determined and is under implementation, further information should be available by 2026-12-13 2000 PST. </p></div>",
-      "detailsText": "Fabric customers may experience issues with data plane operations and Notebook session acquisition in the service due to an ongoing storage issue. The mitigation has been determined and is under implementation, further information should be available by 2026-12-13 2000 PST.",
-      "hash": "b8bd2277f955d6e2421f0c8623d579b8324fabcb584230a8ea4c4eb9f4592292"
+      "resolvedRaw": "12/13/2026 9:30:00 PM",
+      "resolvedAt": "2026-12-13T21:30:00.000Z",
+      "detailsHtml": "<div class=\"ck-content\" data-wrapper=\"true\" dir=\"ltr\" style=\"--ck-image-style-spacing: 1.5em; --ck-inline-image-style-spacing: calc(var(--ck-image-style-spacing) / 2); font-family: Segoe UI; font-size: 11pt;\"><p style=\"margin: 0; text-align: start;\" dir=\"ltr\"><span>Microsoft Fabric Customers may have experienced intermittent failures for data plane operations and Notebook session acquisition due to an Azure Storage outage.</span></p></div>",
+      "detailsText": "Microsoft Fabric Customers may have experienced intermittent failures for data plane operations and Notebook session acquisition due to an Azure Storage outage.",
+      "hash": "1dc944c30fdd0e01304d910c6a9a9f8baf1586c6e0497b98c2510506ad69c4db"
     },
     {
-      "type": "active",
+      "type": "resolved",
       "serviceNotificationId": "70a47cf5-a1f5-f111-84e9-6045bd0330a4",
-      "serviceStatus": "Degraded",
+      "serviceStatus": "",
       "region": "",
       "reportedRaw": "12/11/2026 12:31:55 PM",
       "reportedAt": "2026-12-11T12:31:55.000Z",
-      "resolvedRaw": "",
-      "resolvedAt": null,
-      "detailsHtml": "<div class=\"ck-content\" data-wrapper=\"true\" dir=\"ltr\" style=\"--ck-image-style-spacing: 1.5em; --ck-inline-image-style-spacing: calc(var(--ck-image-style-spacing) / 2); font-family: Segoe UI; font-size: 11pt;\"><p style=\"margin: 0; text-align: start;\" dir=\"ltr\"><span data-teams=\"true\">Fabric customers using Fabric Artifact sharing may see emails not being received. Copy link and Teams options continue to work. Engineers have identified the root cause, and a fix is expected to be deployed by end-of-day 12/13/2026</span></p></div>",
-      "detailsText": "Fabric customers using Fabric Artifact sharing may see emails not being received. Copy link and Teams options continue to work. Engineers have identified the root cause, and a fix is expected to be deployed by end-of-day 12/13/2026",
-      "hash": "6a8576e1ba4d1384b9f01d0aad99f8101da779071680fa2147cefc73e85ce66d"
-    }
-  ],
-  "resolved": [
+      "resolvedRaw": "12/13/2026 8:30:00 PM",
+      "resolvedAt": "2026-12-13T20:30:00.000Z",
+      "detailsHtml": "<div class=\"ck-content\" data-wrapper=\"true\" dir=\"ltr\" style=\"--ck-image-style-spacing: 1.5em; --ck-inline-image-style-spacing: calc(var(--ck-image-style-spacing) / 2); font-family: Segoe UI; font-size: 11pt;\"><p style=\"margin: 0; text-align: start;\" dir=\"ltr\"><span data-teams=\"true\">Fabric customers using Fabric Artifact sharing may have observed emails not being received. Copy link and Teams options continue to work.</span></p></div>",
+      "detailsText": "Fabric customers using Fabric Artifact sharing may have observed emails not being received. Copy link and Teams options continue to work.",
+      "hash": "04827b7506ccf0665e52090f8a013dd1d94afb8b77d6f27cae01733c49e8bdca"
+    },
     {
       "type": "resolved",
       "serviceNotificationId": "89741e07-02f6-f111-a2ce-000d3a3442b7",

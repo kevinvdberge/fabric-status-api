@@ -1,13 +1,125 @@
 {
-  "generatedAt": "2026-12-14T04:30:15.497Z",
+  "generatedAt": "2026-12-14T21:39:43.044Z",
   "sourceUrl": "https://www.fabric-gps.com/api/changelog?days=30",
-  "count": 67,
+  "count": 79,
   "changelog": {
     "days": [
       {
-        "count": 1,
+        "count": 14,
         "date": "2026-12-14",
         "items": [
+          {
+            "active": true,
+            "changed_columns": [
+              "Release Date 2026-09-30 -> 2027-03-31",
+              "Description updated",
+              "Semester 2025 Wave 2 (Krypton) (Public) -> FY27 Q3 (Jan-Mar 2027) [Public]"
+            ],
+            "feature_name": "Airflow - Network Security",
+            "last_modified": "2026-12-14",
+            "product_name": "Data Factory",
+            "release_date": "Q1 2027",
+            "release_item_id": "46139b5a-c49d-f011-b41c-6045bd00f9db",
+            "release_status": "Planned",
+            "release_type": "Public preview"
+          },
+          {
+            "active": true,
+            "changed_columns": [
+              "Release Date 2026-09-30 -> 2027-03-31",
+              "Release Type General availability -> Public preview"
+            ],
+            "feature_name": "Airflow - Support for Apache Airflow 3.x",
+            "last_modified": "2026-12-14",
+            "product_name": "Data Factory",
+            "release_date": "Q1 2027",
+            "release_item_id": "e31334da-267e-f111-ab0f-6045bd00f798",
+            "release_status": "Planned",
+            "release_type": "Public preview"
+          },
+          {
+            "active": true,
+            "changed_columns": [
+              "Release Date 2026-09-30 -> 2027-03-31",
+              "Release Type Public preview -> General availability",
+              "Name Pipelines - Pipeline Dependencies -> Pipelines - Pipeline Dependencies (Run conditions)",
+              "Semester 2026 Wave 1 (Rubidium) (Public) -> FY27 Q3 (Jan-Mar 2027) [Public]"
+            ],
+            "feature_name": "Pipelines - Pipeline Dependencies (Run conditions)",
+            "last_modified": "2026-12-14",
+            "product_name": "Data Factory",
+            "release_date": "Q1 2027",
+            "release_item_id": "6c71cf1a-007f-f111-ab0f-6045bd00f798",
+            "release_status": "Planned",
+            "release_type": "General availability"
+          },
+          {
+            "active": true,
+            "changed_columns": [
+              "Release Status Planned -> Shipped",
+              "Name Pipelines - Pipeline Dependencies -> Pipelines - Pipeline Dependencies (Run conditions)"
+            ],
+            "feature_name": "Pipelines - Pipeline Dependencies (Run conditions)",
+            "last_modified": "2026-12-14",
+            "product_name": "Data Factory",
+            "release_date": "Q3 2026",
+            "release_item_id": "754bc857-509d-f011-b41c-6045bd00f9db",
+            "release_status": "Shipped",
+            "release_type": "Public preview"
+          },
+          {
+            "active": true,
+            "changed_columns": [
+              "Release Status Planned -> Shipped"
+            ],
+            "feature_name": "Pipelines - Run Pipeline when dependencies are met",
+            "last_modified": "2026-12-14",
+            "product_name": "Data Factory",
+            "release_date": "Q3 2026",
+            "release_item_id": "f8636911-7191-ef11-ac21-002248098a98",
+            "release_status": "Shipped",
+            "release_type": "Public preview"
+          },
+          {
+            "active": true,
+            "changed_columns": [
+              "Added to roadmap"
+            ],
+            "feature_name": "Dashboards Auto save",
+            "last_modified": "2026-12-14",
+            "product_name": "Real-Time Intelligence",
+            "release_date": "Q1 2027",
+            "release_item_id": "34fd093e-e9f7-f111-a2ce-000d3a34471f",
+            "release_status": "Planned",
+            "release_type": "General availability"
+          },
+          {
+            "active": true,
+            "changed_columns": [
+              "Release Type Public preview -> General availability",
+              "Name Eventhouse onboarding Agent (copilot experience) -> Eventhouse Onboarding in copilot [GA]"
+            ],
+            "feature_name": "Eventhouse Onboarding in copilot [GA]",
+            "last_modified": "2026-12-14",
+            "product_name": "Real-Time Intelligence",
+            "release_date": "Q1 2027",
+            "release_item_id": "a697c5aa-c99c-f111-b8db-6045bd02b37f",
+            "release_status": "Planned",
+            "release_type": "General availability"
+          },
+          {
+            "active": true,
+            "changed_columns": [
+              "Name Eventhouse Onboarding AI Agent -> Eventhouse Onboarding in copilot [PuPr]"
+            ],
+            "feature_name": "Eventhouse Onboarding in copilot [PuPr]",
+            "last_modified": "2026-12-14",
+            "product_name": "Real-Time Intelligence",
+            "release_date": "Q2 2027",
+            "release_item_id": "3253d652-cf9c-f111-b8db-6045bd02b37f",
+            "release_status": "Planned",
+            "release_type": "Public preview"
+          },
           {
             "active": true,
             "changed_columns": [
@@ -20,11 +132,76 @@
             "release_item_id": "714d2deb-263e-f111-88b5-6045bd0066ad",
             "release_status": "Planned",
             "release_type": "General availability"
+          },
+          {
+            "active": true,
+            "changed_columns": [
+              "Added to roadmap"
+            ],
+            "feature_name": "File streaming - Continuous ingestion from Azure storage",
+            "last_modified": "2026-12-14",
+            "product_name": "Real-Time Intelligence",
+            "release_date": "Q1 2027",
+            "release_item_id": "79338ca9-bd3f-f111-88b5-000d3a36696c",
+            "release_status": "Planned",
+            "release_type": "Public preview"
+          },
+          {
+            "active": true,
+            "changed_columns": [
+              "Description updated"
+            ],
+            "feature_name": "Unify schematized and untyped event processing with Schema-aware Eventstreams",
+            "last_modified": "2026-12-14",
+            "product_name": "Real-Time Intelligence",
+            "release_date": "Q1 2027",
+            "release_item_id": "8b67aadc-d4f5-f111-84e9-6045bd03380c",
+            "release_status": "Planned",
+            "release_type": "General availability"
+          },
+          {
+            "active": true,
+            "changed_columns": [
+              "Name Workspace Private Link for Eventstream's Select Sources & Destinations -> Workspace Private Link Support for Eventstream"
+            ],
+            "feature_name": "Workspace Private Link Support for Eventstream",
+            "last_modified": "2026-12-14",
+            "product_name": "Real-Time Intelligence",
+            "release_date": "Q4 2026",
+            "release_item_id": "cde82016-24a6-f011-bbd3-000d3a5b0efa",
+            "release_status": "Planned",
+            "release_type": "General availability"
+          },
+          {
+            "active": true,
+            "changed_columns": [
+              "Release Status Planned -> Shipped"
+            ],
+            "feature_name": "Smaller max vCore options and resizing",
+            "last_modified": "2026-12-14",
+            "product_name": "SQL database",
+            "release_date": "Q4 2026",
+            "release_item_id": "009295f2-84b6-f111-aaab-7ced8d70bb60",
+            "release_status": "Shipped",
+            "release_type": "General availability"
+          },
+          {
+            "active": true,
+            "changed_columns": [
+              "Added to roadmap"
+            ],
+            "feature_name": "Workspace level Private Link for SQL database",
+            "last_modified": "2026-12-14",
+            "product_name": "SQL database",
+            "release_date": "Q1 2027",
+            "release_item_id": "6b6fb3b9-b1b6-f111-aaab-7ced8d70b9bd",
+            "release_status": "Planned",
+            "release_type": "General availability"
           }
         ]
       },
       {
-        "count": 5,
+        "count": 4,
         "date": "2026-12-12",
         "items": [
           {
@@ -76,19 +253,6 @@
             "product_name": "Real-Time Intelligence",
             "release_date": "Q1 2027",
             "release_item_id": "aa858b30-d73d-f111-88b5-6045bd0a8ec1",
-            "release_status": "Planned",
-            "release_type": "General availability"
-          },
-          {
-            "active": true,
-            "changed_columns": [
-              "Added to roadmap"
-            ],
-            "feature_name": "Unify schematized and untyped event processing with Schema-aware Eventstreams",
-            "last_modified": "2026-12-12",
-            "product_name": "Real-Time Intelligence",
-            "release_date": "Q1 2027",
-            "release_item_id": "8b67aadc-d4f5-f111-84e9-6045bd03380c",
             "release_status": "Planned",
             "release_type": "General availability"
           }
@@ -982,6 +1146,6 @@
         ]
       }
     ],
-    "total_items": 67
+    "total_items": 79
   }
 }

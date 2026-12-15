@@ -1,7 +1,21 @@
 {
-  "generatedAt": "2026-12-14T21:39:43.012Z",
+  "generatedAt": "2026-12-15T15:43:02.180Z",
   "sourceUrl": "https://support.fabric.microsoft.com/support/",
   "supportLevel": "Unofficial public Microsoft Fabric status mirror based on HTML scraping",
-  "count": 0,
-  "active": []
+  "count": 1,
+  "active": [
+    {
+      "type": "active",
+      "serviceNotificationId": "77234d20-94f8-f111-a2ce-000d3a344cd1",
+      "serviceStatus": "Degraded",
+      "region": "Africa",
+      "reportedRaw": "12/15/2026 6:30:08 AM",
+      "reportedAt": "2026-12-15T06:30:08.000Z",
+      "resolvedRaw": "",
+      "resolvedAt": null,
+      "detailsHtml": "<div class=\"ck-content\" data-wrapper=\"true\" dir=\"ltr\" style=\"--ck-image-style-spacing: 1.5em; --ck-inline-image-style-spacing: calc(var(--ck-image-style-spacing) / 2); font-family: Segoe UI; font-size: 11pt;\"><p style=\"margin: 0in;\"><span style=\"font-family:Calibri;font-size:11.0pt;\">Microsoft Fabric customers with tenants located in South Africa North region may experience issues while performing spark and notebook operations. Engineers are investigating the issue and an update will be provided soon.</span></p></div>",
+      "detailsText": "Microsoft Fabric customers with tenants located in South Africa North region may experience issues while performing spark and notebook operations. Engineers are investigating the issue and an update will be provided soon.",
+      "hash": "195c7e2c9aeac49c3d7b4f9a6edd41b2aed0978d008d0156a495196ea6f4e27e"
+    }
+  ]
 }

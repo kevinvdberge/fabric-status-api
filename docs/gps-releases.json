@@ -1,9 +1,24 @@
 {
-  "generatedAt": "2026-12-15T15:43:02.216Z",
+  "generatedAt": "2026-12-16T07:29:21.400Z",
   "sourceUrl": "https://www.fabric-gps.com/api/releases?page_size=100&sort=last_modified",
   "count": 100,
   "releases": {
     "data": [
+      {
+        "active": true,
+        "blog_title": "Bring your catalog, not your data: How we designed Catalog Federation in Microsoft OneLake (Generally Available)",
+        "blog_url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Bring-your-catalog-not-your-data-How-we-designed-Catalog/ba-p/5464636",
+        "feature_description": "We are introducing **Data Source**, a new Microsoft Fabric item that brings the metadata of your external data sources into Fabric, keeps it in sync, and makes it discoverable in OneLake catalog alongside your Fabric items. You get one view of your data estate for governance, analytics, and AI, before any data moves.As Microsoft consolidates its data governance capabilities in Fabric, Data Source gives organizations that scan external sources with Microsoft Purview Data Map today a Fabric-native way to catalog them.Each Data Source holds the metadata of one external source: schemas, tables, views, columns, data types, and descriptions, plus keys and tags where the source exposes them. It stores no credentials and no data.**Key benefits and scenarios:**- **Catalog without moving data:** Scan through your existing Fabric connections and on-premises data gateways, and capture metadata only.- **Keep metadata current:** Sync on demand or on a schedule. Each run picks up new and changed objects, flags objects removed at the source, and records status and history.- **Discover before you build:** Find external tables and columns in OneLake catalog, so teams know what data exists before they build a pipeline, shortcut, or mirror.- **Control who sees what:** Share a Data Source like any Fabric item. Seeing metadata never grants access to the data; reading data still requires the user's own connection or a source-level grant.Initial supported sources include Azure Databricks Unity Catalog, Snowflake, Azure SQL Database, SQL Server, and Azure Data Lake Storage Gen2, with more to follow.",
+        "feature_description_html": "<p>We are introducing <strong>Data Source</strong>, a new Microsoft Fabric item that brings the metadata of your external data sources into Fabric, keeps it in sync, and makes it discoverable in OneLake catalog alongside your Fabric items. You get one view of your data estate for governance, analytics, and AI, before any data moves.As Microsoft consolidates its data governance capabilities in Fabric, Data Source gives organizations that scan external sources with Microsoft Purview Data Map today a Fabric-native way to catalog them.Each Data Source holds the metadata of one external source: schemas, tables, views, columns, data types, and descriptions, plus keys and tags where the source exposes them. It stores no credentials and no data.</p>\n<p><strong>Key benefits and scenarios:</strong></p>\n<ul>\n<li><strong>Catalog without moving data:</strong> Scan through your existing Fabric connections and on-premises data gateways, and capture metadata only.</li>\n<li><strong>Keep metadata current:</strong> Sync on demand or on a schedule. Each run picks up new and changed objects, flags objects removed at the source, and records status and history.</li>\n<li><strong>Discover before you build:</strong> Find external tables and columns in OneLake catalog, so teams know what data exists before they build a pipeline, shortcut, or mirror.</li>\n<li><strong>Control who sees what:</strong> Share a Data Source like any Fabric item. Seeing metadata never grants access to the data; reading data still requires the user's own connection or a source-level grant.Initial supported sources include Azure Databricks Unity Catalog, Snowflake, Azure SQL Database, SQL Server, and Azure Data Lake Storage Gen2, with more to follow.</li>\n</ul>",
+        "feature_name": "Data Source - Catalog and sync metadata from external data sources",
+        "last_modified": "2026-12-15",
+        "product_id": "a821f83f-dbd6-ee11-9079-000d3a310f67",
+        "product_name": "Data Factory",
+        "release_date": "Q1 2027",
+        "release_item_id": "7927f977-b6f8-f111-a2ce-000d3a34435c",
+        "release_status": "Planned",
+        "release_type": "Public preview"
+      },
       {
         "active": true,
         "blog_title": null,
@@ -321,8 +336,8 @@
       },
       {
         "active": true,
-        "blog_title": "SharePoint Site Picker for easily connecting SharePoint data in Microsoft Fabric (Preview)",
-        "blog_url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/sharepoint-site-picker-for-easily-connecting-sharepoint-data-in-microsoft-fabric/5172133",
+        "blog_title": "Power BI December 2026 Feature Summary",
+        "blog_url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Power-BI-December-2026-Feature-Summary/ba-p/5452242",
         "feature_description": "We are enhancing Power Query's Modern Get Data experience with SharePoint browsing, enabling customers to discover and select files and folders directly from their SharePoint sites instead of manually finding and copying URLs.This improvement makes it easier for business users to connect to the shared data their teams already use. By bringing SharePoint browsing into Get Data, customers can spend less time locating the correct file links and more time preparing data for analysis.Key benefits and scenarios:* Browse rather than copy links: Navigate SharePoint sites and folders to select the content needed for data preparation.* Connect to everyday business files: Bring shared files into Power Query through a guided selection experience.* Move smoothly into data preparation: Preview the selected data and begin transforming it within the familiar Power Query authoring flow.* Keep connection flexibility: Use browsing for simpler discovery while retaining manual URL entry when preferred.This release simplifies the path from shared content in SharePoint to data preparation in Power Query.",
         "feature_description_html": "<p>We are enhancing Power Query's Modern Get Data experience with SharePoint browsing, enabling customers to discover and select files and folders directly from their SharePoint sites instead of manually finding and copying URLs.</p>\n<p>This improvement makes it easier for business users to connect to the shared data their teams already use. By bringing SharePoint browsing into Get Data, customers can spend less time locating the correct file links and more time preparing data for analysis.Key benefits and scenarios:</p>\n<ul>\n<li>Browse rather than copy links: Navigate SharePoint sites and folders to select the content needed for data preparation.</li>\n<li>Connect to everyday business files: Bring shared files into Power Query through a guided selection experience.</li>\n<li>Move smoothly into data preparation: Preview the selected data and begin transforming it within the familiar Power Query authoring flow.</li>\n<li>Keep connection flexibility: Use browsing for simpler discovery while retaining manual URL entry when preferred.</li>\n</ul>\n<p>This release simplifies the path from shared content in SharePoint to data preparation in Power Query.</p>",
         "feature_name": "Power Query - Browse SharePoint in Modern Get Data",
@@ -1488,21 +1503,6 @@
         "release_item_id": "f152e5fd-1fbf-f011-bbd3-000d3a3740cc",
         "release_status": "Shipped",
         "release_type": "General availability"
-      },
-      {
-        "active": true,
-        "blog_title": null,
-        "blog_url": null,
-        "feature_description": "This feature is to offer a model alias that provides a stable, human-readable name pointing to a specific model version. This lets them switch, promote, or roll back model versions safely without breaking downstream integrations.",
-        "feature_description_html": "<p>This feature is to offer a model alias that provides a stable, human-readable name pointing to a specific model version. This lets them switch, promote, or roll back model versions safely without breaking downstream integrations.</p>",
-        "feature_name": "MLOps: model alias",
-        "last_modified": "2026-11-07",
-        "product_id": "0522b590-dcd6-ee11-9079-000d3a310f67",
-        "product_name": "Data Science",
-        "release_date": "Q2 2027",
-        "release_item_id": "761be85d-2358-f111-bec7-6045bd00f798",
-        "release_status": "Planned",
-        "release_type": "Public preview"
       }
     ],
     "links": {
@@ -1519,7 +1519,7 @@
       "page": 1,
       "page_size": 100,
       "prev_page": null,
-      "total_items": 1152,
+      "total_items": 1153,
       "total_pages": 12
     }
   }

@@ -1,9 +1,28 @@
 {
-  "generatedAt": "2026-12-15T15:43:02.216Z",
+  "generatedAt": "2026-12-16T07:29:21.400Z",
   "sourceUrl": "https://www.fabric-gps.com/api/changelog?days=30",
-  "count": 79,
+  "count": 80,
   "changelog": {
     "days": [
+      {
+        "count": 1,
+        "date": "2026-12-15",
+        "items": [
+          {
+            "active": true,
+            "changed_columns": [
+              "Added to roadmap"
+            ],
+            "feature_name": "Data Source - Catalog and sync metadata from external data sources",
+            "last_modified": "2026-12-15",
+            "product_name": "Data Factory",
+            "release_date": "Q1 2027",
+            "release_item_id": "7927f977-b6f8-f111-a2ce-000d3a34435c",
+            "release_status": "Planned",
+            "release_type": "Public preview"
+          }
+        ]
+      },
       {
         "count": 14,
         "date": "2026-12-14",
@@ -1146,6 +1165,6 @@
         ]
       }
     ],
-    "total_items": 79
+    "total_items": 80
   }
 }

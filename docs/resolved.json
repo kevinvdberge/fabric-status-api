@@ -1,9 +1,22 @@
 {
-  "generatedAt": "2026-12-17T13:37:31.841Z",
+  "generatedAt": "2026-12-17T18:39:09.962Z",
   "sourceUrl": "https://support.fabric.microsoft.com/support/",
   "supportLevel": "Unofficial public Microsoft Fabric status mirror based on HTML scraping",
-  "count": 267,
+  "count": 268,
   "resolved": [
+    {
+      "type": "resolved",
+      "serviceNotificationId": "83715171-36fa-f111-a2ce-000d3a344387",
+      "serviceStatus": "",
+      "region": "",
+      "reportedRaw": "12/17/2026 8:22:13 AM",
+      "reportedAt": "2026-12-17T08:22:13.000Z",
+      "resolvedRaw": "12/17/2026 10:30:00 AM",
+      "resolvedAt": "2026-12-17T10:30:00.000Z",
+      "detailsHtml": "<div class=\"ck-content\" data-wrapper=\"true\" dir=\"ltr\" style=\"--ck-image-style-spacing: 1.5em; --ck-inline-image-style-spacing: calc(var(--ck-image-style-spacing) / 2); font-family: Segoe UI; font-size: 11pt;\"><p style=\"margin: 0; text-align: start;\" dir=\"ltr\"><span style=\"font-size:inherit;\"><span data-teams=\"true\">Fabric customers might have issues running Data Pipeline Copy activities configured to use Workspace staging may find that the activity fails immediately with the error \"Cannot resolve integration runtime 'WorkspaceIR'. Engineers have identified the issue and working on resolving the issue by 10:30 PDT .</span></span></p></div>",
+      "detailsText": "Fabric customers might have issues running Data Pipeline Copy activities configured to use Workspace staging may find that the activity fails immediately with the error \"Cannot resolve integration runtime 'WorkspaceIR'. Engineers have identified the issue and working on resolving the issue by 10:30 PDT .",
+      "hash": "c2da06635c83206e9102b92ec37c54ebf52d7817aa2ad123dce0013cdfd82d57"
+    },
     {
       "type": "resolved",
       "serviceNotificationId": "77234d20-94f8-f111-a2ce-000d3a344cd1",

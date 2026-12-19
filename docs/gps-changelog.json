@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-18T22:27:06.506Z",
+  "generatedAt": "2026-12-19T01:30:55.581Z",
   "sourceUrl": "https://www.fabric-gps.com/api/changelog?days=30",
-  "count": 77,
+  "count": 73,
   "changelog": {
     "days": [
       {
@@ -1060,66 +1060,8 @@
             "release_type": "Public preview"
           }
         ]
-      },
-      {
-        "count": 4,
-        "date": "2026-11-18",
-        "items": [
-          {
-            "active": true,
-            "changed_columns": [
-              "Release Status Planned -> Shipped"
-            ],
-            "feature_name": "COPY INTO - Support Workspace Identity",
-            "last_modified": "2026-11-18",
-            "product_name": "Data Warehouse",
-            "release_date": "Q3 2026",
-            "release_item_id": "aa94dc1e-14b9-f011-bbd2-0022480a2ecf",
-            "release_status": "Shipped",
-            "release_type": "Public preview"
-          },
-          {
-            "active": true,
-            "changed_columns": [
-              "Release Status Planned -> Shipped"
-            ],
-            "feature_name": "SQL Audit Logs Improvments",
-            "last_modified": "2026-11-18",
-            "product_name": "Data Warehouse",
-            "release_date": "Q3 2026",
-            "release_item_id": "e75dc0ae-3722-f011-9989-000d3a302e4a",
-            "release_status": "Shipped",
-            "release_type": "General availability"
-          },
-          {
-            "active": true,
-            "changed_columns": [
-              "Release Status Planned -> Shipped"
-            ],
-            "feature_name": "Bring your own Eventhub to Fabric Eventstream",
-            "last_modified": "2026-11-18",
-            "product_name": "Real-Time Intelligence",
-            "release_date": "Q4 2026",
-            "release_item_id": "ee5af75d-3f4a-f111-bec7-002248085b3f",
-            "release_status": "Shipped",
-            "release_type": "Public preview"
-          },
-          {
-            "active": true,
-            "changed_columns": [
-              "Release Status Planned -> Shipped"
-            ],
-            "feature_name": "Create SQL Databases in Fabric from SSMS",
-            "last_modified": "2026-11-18",
-            "product_name": "SQL database",
-            "release_date": "Q4 2026",
-            "release_item_id": "7ae96023-9ddf-f111-84e8-00224809f154",
-            "release_status": "Shipped",
-            "release_type": "General availability"
-          }
-        ]
       }
     ],
-    "total_items": 77
+    "total_items": 73
   }
 }

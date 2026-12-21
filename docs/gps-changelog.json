@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-20T22:20:52.973Z",
+  "generatedAt": "2026-12-21T01:26:50.818Z",
   "sourceUrl": "https://www.fabric-gps.com/api/changelog?days=30",
-  "count": 63,
+  "count": 61,
   "changelog": {
     "days": [
       {
@@ -892,40 +892,8 @@
             "release_type": "General availability"
           }
         ]
-      },
-      {
-        "count": 2,
-        "date": "2026-11-20",
-        "items": [
-          {
-            "active": true,
-            "changed_columns": [
-              "Release Type General availability -> Public preview"
-            ],
-            "feature_name": "Ontology Health",
-            "last_modified": "2026-11-20",
-            "product_name": "IQ",
-            "release_date": "Q2 2027",
-            "release_item_id": "8a059230-3855-f111-bec7-000d3a36696c",
-            "release_status": "Planned",
-            "release_type": "Public preview"
-          },
-          {
-            "active": true,
-            "changed_columns": [
-              "Added to roadmap"
-            ],
-            "feature_name": "Outbound access protection for Ontology",
-            "last_modified": "2026-11-20",
-            "product_name": "IQ",
-            "release_date": "Q4 2026",
-            "release_item_id": "4b58794a-1de5-f111-84e8-6045bd0187f7",
-            "release_status": "Planned",
-            "release_type": "Public preview"
-          }
-        ]
       }
     ],
-    "total_items": 63
+    "total_items": 61
   }
 }

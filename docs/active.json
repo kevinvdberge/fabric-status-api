@@ -1,21 +1,7 @@
 {
-  "generatedAt": "2026-12-21T17:14:19.526Z",
+  "generatedAt": "2026-12-21T23:36:56.976Z",
   "sourceUrl": "https://support.fabric.microsoft.com/support/",
   "supportLevel": "Unofficial public Microsoft Fabric status mirror based on HTML scraping",
-  "count": 1,
-  "active": [
-    {
-      "type": "active",
-      "serviceNotificationId": "3d3349cc-50fd-f111-a2ce-e4fade55e512",
-      "serviceStatus": "Degraded",
-      "region": "",
-      "reportedRaw": "12/21/2026 7:10:11 AM",
-      "reportedAt": "2026-12-21T07:10:11.000Z",
-      "resolvedRaw": "",
-      "resolvedAt": null,
-      "detailsHtml": "<div class=\"ck-content\" data-wrapper=\"true\" dir=\"ltr\" style=\"--ck-image-style-spacing: 1.5em; --ck-inline-image-style-spacing: calc(var(--ck-image-style-spacing) / 2); font-family: Segoe UI; font-size: 11pt;\"><div data-wrapper=\"true\" dir=\"ltr\">Power BI customers in SouthCentral US may experience intermittent issues while loading reports in the service. Engineers are investigating the issue and an update will be provided soon.</div></div>",
-      "detailsText": "Power BI customers in SouthCentral US may experience intermittent issues while loading reports in the service. Engineers are investigating the issue and an update will be provided soon.",
-      "hash": "9ab16e5ba0b9a3ce5ea716885bf45fc108464627da69b3e2e3bc3df4a8062466"
-    }
-  ]
+  "count": 0,
+  "active": []
 }

@@ -1,9 +1,82 @@
 {
-  "generatedAt": "2026-12-28T11:26:04.599Z",
+  "generatedAt": "2026-12-28T21:38:31.044Z",
   "sourceUrl": "https://www.fabric-gps.com/api/changelog?days=30",
-  "count": 55,
+  "count": 60,
   "changelog": {
     "days": [
+      {
+        "count": 5,
+        "date": "2026-12-28",
+        "items": [
+          {
+            "active": true,
+            "changed_columns": [
+              "Release Type Public preview -> General availability",
+              "Release Status Planned -> Shipped"
+            ],
+            "feature_name": "Add to preset for Power BI visuals",
+            "last_modified": "2026-12-28",
+            "product_name": "Power BI",
+            "release_date": "Q4 2026",
+            "release_item_id": "e326538e-d31f-f111-8341-6045bd0a8ec1",
+            "release_status": "Shipped",
+            "release_type": "General availability"
+          },
+          {
+            "active": true,
+            "changed_columns": [
+              "Release Type Public preview -> General availability",
+              "Release Status Planned -> Shipped"
+            ],
+            "feature_name": "Filter action button to show filter options on the visual",
+            "last_modified": "2026-12-28",
+            "product_name": "Power BI",
+            "release_date": "Q4 2026",
+            "release_item_id": "4ffd1a22-b7bb-f111-aaad-000d3a373559",
+            "release_status": "Shipped",
+            "release_type": "General availability"
+          },
+          {
+            "active": true,
+            "changed_columns": [
+              "Release Status Planned -> Shipped"
+            ],
+            "feature_name": "List slicer with dropdown mode",
+            "last_modified": "2026-12-28",
+            "product_name": "Power BI",
+            "release_date": "Q4 2026",
+            "release_item_id": "ba851f2d-d21f-f111-8341-6045bd0a8ec1",
+            "release_status": "Shipped",
+            "release_type": "General availability"
+          },
+          {
+            "active": true,
+            "changed_columns": [
+              "Release Date 2026-11-16 -> 2027-03-31"
+            ],
+            "feature_name": "Organizational themes for Power BI reports",
+            "last_modified": "2026-12-28",
+            "product_name": "Power BI",
+            "release_date": "Q1 2027",
+            "release_item_id": "6cda5cd3-d31f-f111-8341-6045bd0a8ec1",
+            "release_status": "Planned",
+            "release_type": "General availability"
+          },
+          {
+            "active": true,
+            "changed_columns": [
+              "Added to roadmap"
+            ],
+            "feature_name": "Workspace identity authentication for Eventstream sources in private networks",
+            "last_modified": "2026-12-28",
+            "product_name": "Real-Time Intelligence",
+            "release_date": "Q1 2027",
+            "release_item_id": "fbfc5577-f002-f211-b015-e4fade55e21b",
+            "release_status": "Planned",
+            "release_type": "Public preview"
+          }
+        ]
+      },
       {
         "count": 1,
         "date": "2026-12-15",
@@ -797,6 +870,6 @@
         ]
       }
     ],
-    "total_items": 55
+    "total_items": 60
   }
 }

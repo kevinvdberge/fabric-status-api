@@ -1,11 +1,33 @@
 {
-  "generatedAt": "2026-12-28T21:38:31.044Z",
+  "generatedAt": "2026-12-29T04:00:36.830Z",
   "sourceUrl": "https://www.fabric-gps.com/api/changelog?days=30",
-  "count": 60,
+  "count": 62,
   "changelog": {
     "days": [
       {
-        "count": 5,
+        "count": 1,
+        "date": "2026-12-29",
+        "items": [
+          {
+            "active": true,
+            "changed_columns": [
+              "Release Date 2027-03-31 -> 2026-12-31",
+              "Release Type Public preview -> General availability",
+              "Release Status Planned -> Shipped",
+              "Name Sort action button to show filter options on the visual -> Sort action button to show filter options on the table visual"
+            ],
+            "feature_name": "Sort action button to show filter options on the table visual",
+            "last_modified": "2026-12-29",
+            "product_name": "Power BI",
+            "release_date": "Q4 2026",
+            "release_item_id": "e8617575-b7bb-f111-aaad-000d3a373559",
+            "release_status": "Shipped",
+            "release_type": "General availability"
+          }
+        ]
+      },
+      {
+        "count": 6,
         "date": "2026-12-28",
         "items": [
           {
@@ -61,6 +83,19 @@
             "release_item_id": "6cda5cd3-d31f-f111-8341-6045bd0a8ec1",
             "release_status": "Planned",
             "release_type": "General availability"
+          },
+          {
+            "active": true,
+            "changed_columns": [
+              "Release Date 2026-12-31 -> 2027-03-31"
+            ],
+            "feature_name": "Secure Fabric Eventstreams with customer-managed keys",
+            "last_modified": "2026-12-28",
+            "product_name": "Real-Time Intelligence",
+            "release_date": "Q1 2027",
+            "release_item_id": "61963fc1-c6f0-f011-8407-000d3a3ac4a5",
+            "release_status": "Planned",
+            "release_type": "Public preview"
           },
           {
             "active": true,
@@ -870,6 +905,6 @@
         ]
       }
     ],
-    "total_items": 60
+    "total_items": 62
   }
 }

@@ -1,9 +1,41 @@
 {
-  "generatedAt": "2026-12-30T01:27:05.286Z",
+  "generatedAt": "2026-12-30T08:21:32.042Z",
   "sourceUrl": "https://www.fabric-gps.com/api/changelog?days=30",
-  "count": 59,
+  "count": 60,
   "changelog": {
     "days": [
+      {
+        "count": 2,
+        "date": "2026-12-30",
+        "items": [
+          {
+            "active": true,
+            "changed_columns": [
+              "Release Date 2026-12-31 -> 2027-03-31"
+            ],
+            "feature_name": "Unified GetData Full Page Experience",
+            "last_modified": "2026-12-30",
+            "product_name": "Real-Time Intelligence",
+            "release_date": "Q1 2027",
+            "release_item_id": "b3544bc9-afb7-f111-aaab-7ced8d70b853",
+            "release_status": "Planned",
+            "release_type": "General availability"
+          },
+          {
+            "active": true,
+            "changed_columns": [
+              "Release Date 2026-12-31 -> 2027-03-31"
+            ],
+            "feature_name": "Workspace Private Link Support for Eventstream",
+            "last_modified": "2026-12-30",
+            "product_name": "Real-Time Intelligence",
+            "release_date": "Q1 2027",
+            "release_item_id": "cde82016-24a6-f011-bbd3-000d3a5b0efa",
+            "release_status": "Planned",
+            "release_type": "General availability"
+          }
+        ]
+      },
       {
         "count": 1,
         "date": "2026-12-29",
@@ -132,7 +164,7 @@
         ]
       },
       {
-        "count": 14,
+        "count": 13,
         "date": "2026-12-14",
         "items": [
           {
@@ -283,19 +315,6 @@
             "product_name": "Real-Time Intelligence",
             "release_date": "Q1 2027",
             "release_item_id": "8b67aadc-d4f5-f111-84e9-6045bd03380c",
-            "release_status": "Planned",
-            "release_type": "General availability"
-          },
-          {
-            "active": true,
-            "changed_columns": [
-              "Name Workspace Private Link for Eventstream's Select Sources & Destinations -> Workspace Private Link Support for Eventstream"
-            ],
-            "feature_name": "Workspace Private Link Support for Eventstream",
-            "last_modified": "2026-12-14",
-            "product_name": "Real-Time Intelligence",
-            "release_date": "Q4 2026",
-            "release_item_id": "cde82016-24a6-f011-bbd3-000d3a5b0efa",
             "release_status": "Planned",
             "release_type": "General availability"
           },
@@ -860,6 +879,6 @@
         ]
       }
     ],
-    "total_items": 59
+    "total_items": 60
   }
 }

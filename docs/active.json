@@ -1,21 +1,7 @@
 {
-  "generatedAt": "2026-12-29T20:22:41.711Z",
+  "generatedAt": "2026-12-30T01:27:05.232Z",
   "sourceUrl": "https://support.fabric.microsoft.com/support/",
   "supportLevel": "Unofficial public Microsoft Fabric status mirror based on HTML scraping",
-  "count": 1,
-  "active": [
-    {
-      "type": "active",
-      "serviceNotificationId": "8d047939-a303-f211-b015-e4fade55e77f",
-      "serviceStatus": "Degraded",
-      "region": "",
-      "reportedRaw": "12/29/2026 8:13:01 AM",
-      "reportedAt": "2026-12-29T08:13:01.000Z",
-      "resolvedRaw": "",
-      "resolvedAt": null,
-      "detailsHtml": "<div class=\"ck-content\" data-wrapper=\"true\" dir=\"ltr\" style=\"--ck-image-style-spacing: 1.5em; --ck-inline-image-style-spacing: calc(var(--ck-image-style-spacing) / 2); font-family: Segoe UI; font-size: 11pt;\"><p style=\"margin: 0;\"><span style=\"background-color:rgb(255,255,255);color:rgba(0,0,0,0.9);font-family:\"Segoe UI VSS (Regular)\", \"Segoe UI\", -apple-system, BlinkMacSystemFont, Roboto, \"Helvetica Neue\", Helvetica, Ubuntu, Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\";font-size:15px;\"><span style=\"display:inline !important;float:none;font-style:normal;font-weight:400;letter-spacing:normal;text-align:left;text-indent:0px;text-transform:none;white-space:normal;word-spacing:0px;\">Power BI customers may experience data retrieval issues in reports that use the legacy Dataflows connector. As a temporary workaround, customers may try switching to the new Dataflows connector. Engineers are actively investigating the issue, and further updates will be provided as they become available.</span></span></p></div>",
-      "detailsText": "Power BI customers may experience data retrieval issues in reports that use the legacy Dataflows connector. As a temporary workaround, customers may try switching to the new Dataflows connector. Engineers are actively investigating the issue, and further updates will be provided as they become available.",
-      "hash": "cc181c0f0395153abcc3568fd6b886217bbba01c4f67f020958d8efd98f0210f"
-    }
-  ]
+  "count": 0,
+  "active": []
 }

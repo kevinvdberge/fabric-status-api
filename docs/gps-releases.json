@@ -1,9 +1,39 @@
 {
-  "generatedAt": "2026-12-30T08:21:32.042Z",
+  "generatedAt": "2026-12-30T16:23:13.660Z",
   "sourceUrl": "https://www.fabric-gps.com/api/releases?page_size=100&sort=last_modified",
   "count": 100,
   "releases": {
     "data": [
+      {
+        "active": true,
+        "blog_title": "Lineage-aware AI with the Fabric item relations API (Preview)",
+        "blog_url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Lineage-aware-AI-with-the-Fabric-item-relations-API-Preview/ba-p/5366064",
+        "feature_description": "Programmatically explore granular lineage across Microsoft Fabric using new REST APIs. Users and applications can trace upstream dependencies and downstream impact across items and their underlying objects, including tables and columns, across workspaces. This enables organizations to automate impact analysis, troubleshoot data dependencies, and integrate Fabric lineage into their governance solutions.",
+        "feature_description_html": "<p>Programmatically explore granular lineage across Microsoft Fabric using new REST APIs. Users and applications can trace upstream dependencies and downstream impact across items and their underlying objects, including tables and columns, across workspaces. This enables organizations to automate impact analysis, troubleshoot data dependencies, and integrate Fabric lineage into their governance solutions.</p>",
+        "feature_name": "Granular lineage graph API",
+        "last_modified": "2026-12-30",
+        "product_id": "796a0af7-2dc7-ee11-9079-000d3a3419a8",
+        "product_name": "Administration, Governance and Security",
+        "release_date": "Q2 2027",
+        "release_item_id": "b3a79b18-21b0-f111-aaab-70a8a59cb66a",
+        "release_status": "Planned",
+        "release_type": "Public preview"
+      },
+      {
+        "active": true,
+        "blog_title": "Govern in OneLake Catalog for Fabric admins (Preview)",
+        "blog_url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/govern-in-onelake-catalog-for-fabric-admins-preview/5172446",
+        "feature_description": "Enable users to discover relevant data assets they do not currently have access to and seamlessly request access directly from the catalog experience.",
+        "feature_description_html": "<p>Enable users to discover relevant data assets they do not currently have access to and seamlessly request access directly from the catalog experience.</p>",
+        "feature_name": "Discover Fabric items and request access",
+        "last_modified": "2026-12-30",
+        "product_id": "796a0af7-2dc7-ee11-9079-000d3a3419a8",
+        "product_name": "Administration, Governance and Security",
+        "release_date": "Q2 2027",
+        "release_item_id": "2a41de53-24b0-f111-aaab-70a8a59cb66a",
+        "release_status": "Planned",
+        "release_type": "Public preview"
+      },
       {
         "active": true,
         "blog_title": "Strengthening data security with workspace-level private connectivity for custom endpoints for Eventstream (Preview)",
@@ -33,6 +63,36 @@
         "release_item_id": "b3544bc9-afb7-f111-aaab-7ced8d70b853",
         "release_status": "Planned",
         "release_type": "General availability"
+      },
+      {
+        "active": true,
+        "blog_title": null,
+        "blog_url": null,
+        "feature_description": "Capture granular runtime lineage for Spark, Pipelines, and Copy Job in Microsoft Fabric. For Spark, this includes file-, table-, and column-level relationships. Lineage events are captured using the OpenLineage standard and stored in OneLake, enabling organizations to trace actual data movement, assess downstream impact, and integrate lineage into their existing governance tools.",
+        "feature_description_html": "<p>Capture granular runtime lineage for Spark, Pipelines, and Copy Job in Microsoft Fabric. For Spark, this includes file-, table-, and column-level relationships. Lineage events are captured using the OpenLineage standard and stored in OneLake, enabling organizations to trace actual data movement, assess downstream impact, and integrate lineage into their existing governance tools.</p>",
+        "feature_name": "Granular runtime lineage for Spark, Pipelines, and Copy Job",
+        "last_modified": "2026-12-30",
+        "product_id": "796a0af7-2dc7-ee11-9079-000d3a3419a8",
+        "product_name": "Administration, Governance and Security",
+        "release_date": "Q1 2027",
+        "release_item_id": "555073fd-24b0-f111-aaab-70a8a59cb66a",
+        "release_status": "Planned",
+        "release_type": "Public preview"
+      },
+      {
+        "active": true,
+        "blog_title": "Discover items across workspaces with the OneLake Catalog Search API, MCP and CLI tools (Preview)",
+        "blog_url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/Discover-items-across-workspaces-with-the-OneLake-Catalog-Search/ba-p/5176768",
+        "feature_description": "Enable semantic search in OneLake Catalog, allowing users to discover data assets based on business meaning and intent rather than exact keyword matches.",
+        "feature_description_html": "<p>Enable semantic search in OneLake Catalog, allowing users to discover data assets based on business meaning and intent rather than exact keyword matches.</p>",
+        "feature_name": "OneLake catalog Search API - Semantic Search support",
+        "last_modified": "2026-12-30",
+        "product_id": "796a0af7-2dc7-ee11-9079-000d3a3419a8",
+        "product_name": "Administration, Governance and Security",
+        "release_date": "Q1 2027",
+        "release_item_id": "35456e46-22b0-f111-aaab-70a8a59cb66a",
+        "release_status": "Planned",
+        "release_type": "Public preview"
       },
       {
         "active": true,
@@ -1443,66 +1503,6 @@
         "release_item_id": "6b398705-1970-f111-ab0d-000d3a376137",
         "release_status": "Shipped",
         "release_type": "Public preview"
-      },
-      {
-        "active": true,
-        "blog_title": "The next chapter for CI/CD in Fabric Warehouse (Preview)",
-        "blog_url": "https://community.fabric.microsoft.com/t5/Fabric-Updates-Blog/The-next-chapter-for-CI-CD-in-Fabric-Warehouse-Preview/ba-p/5401222",
-        "feature_description": "The Create, Get, and Update Warehouse Definition REST APIs enable programmatic lifecycle management of Fabric warehouses by allowing developers to create warehouses from definitions, retrieve existing warehouse definitions, and apply updates using definition-based payloads. This unlocks automation-first scenarios such as CI/CD, Git integration, and environment promotion, eliminating reliance on manual or UI-driven changes.* Create with Definition - Provision a new warehouse initialized from an item definition payload that supports Dacpac and SQL project artifacts.* Get Definition - Retrieve the definition as Dacpac and SQL projects that contains all object definitions.* Update Definition - Apply incremental updates to an existing warehouse using definition payloads,  that supports Dacpac and SQL project artifacts.",
-        "feature_description_html": "<p>The Create, Get, and Update Warehouse Definition REST APIs enable programmatic lifecycle management of Fabric warehouses by allowing developers to create warehouses from definitions, retrieve existing warehouse definitions, and apply updates using definition-based payloads. This unlocks automation-first scenarios such as CI/CD, Git integration, and environment promotion, eliminating reliance on manual or UI-driven changes.</p>\n<ul>\n<li>Create with Definition</li>\n</ul>\n<ul>\n<li>Provision a new warehouse initialized from an item definition payload that supports Dacpac and SQL project artifacts.</li>\n</ul>\n<ul>\n<li>Get Definition</li>\n</ul>\n<ul>\n<li>Retrieve the definition as Dacpac and SQL projects that contains all object definitions.</li>\n</ul>\n<ul>\n<li>Update Definition</li>\n</ul>\n<ul>\n<li>Apply incremental updates to an existing warehouse using definition payloads,  that supports Dacpac and SQL project artifacts.</li>\n</ul>",
-        "feature_name": "Create, Get, Update warehouse definition Rest API",
-        "last_modified": "2026-11-12",
-        "product_id": "fa3a73cd-dcd6-ee11-9079-000d3a310f67",
-        "product_name": "Data Warehouse",
-        "release_date": "Q3 2026",
-        "release_item_id": "5f0a14b7-1d3c-f111-88b5-002248085b3f",
-        "release_status": "Shipped",
-        "release_type": "General availability"
-      },
-      {
-        "active": true,
-        "blog_title": null,
-        "blog_url": null,
-        "feature_description": "This feature will improve the performance of deleting all data from Fabric Data Warehouse tables through TRUNCATE or DELETE.Feature is awaiting WW deployment.",
-        "feature_description_html": "<p>This feature will improve the performance of deleting all data from Fabric Data Warehouse tables through TRUNCATE or DELETE.Feature is awaiting WW deployment.</p>",
-        "feature_name": "Optimized Truncate or DELETE all data in a table",
-        "last_modified": "2026-11-11",
-        "product_id": "fa3a73cd-dcd6-ee11-9079-000d3a310f67",
-        "product_name": "Data Warehouse",
-        "release_date": "Q4 2026",
-        "release_item_id": "bfd72f56-e13c-f111-88b5-6045bd0a886d",
-        "release_status": "Shipped",
-        "release_type": "General availability"
-      },
-      {
-        "active": true,
-        "blog_title": null,
-        "blog_url": null,
-        "feature_description": "Python Notebooks now integrate with Environments, enabling users to upload and use custom libraries and packages.",
-        "feature_description_html": "<p>Python Notebooks now integrate with Environments, enabling users to upload and use custom libraries and packages.</p>",
-        "feature_name": "Environment - Support for Python Notebook",
-        "last_modified": "2026-11-10",
-        "product_id": "a731518f-36ca-ee11-9079-000d3a341a60",
-        "product_name": "Data Engineering",
-        "release_date": "Q1 2027",
-        "release_item_id": "f5495e72-de01-f111-8406-6045bd00f798",
-        "release_status": "Planned",
-        "release_type": "Public preview"
-      },
-      {
-        "active": true,
-        "blog_title": "Mirroring for Google BigQuery in Microsoft Fabric (Preview)",
-        "blog_url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/mirroring-for-google-bigquery-in-microsoft-fabric-preview/5172584",
-        "feature_description": "",
-        "feature_description_html": "<p>No description available.</p>",
-        "feature_name": "Mirroring - Google Big Query security role replication",
-        "last_modified": "2026-11-10",
-        "product_id": "a821f83f-dbd6-ee11-9079-000d3a310f67",
-        "product_name": "Data Factory",
-        "release_date": "Q1 2027",
-        "release_item_id": "a5261925-3edd-f111-84e8-00224809fcb6",
-        "release_status": "Planned",
-        "release_type": "Public preview"
       }
     ],
     "links": {
@@ -1519,7 +1519,7 @@
       "page": 1,
       "page_size": 100,
       "prev_page": null,
-      "total_items": 1154,
+      "total_items": 1158,
       "total_pages": 12
     }
   }

@@ -1,9 +1,39 @@
 {
-  "generatedAt": "2026-12-31T10:09:49.607Z",
+  "generatedAt": "2026-12-31T17:53:51.517Z",
   "sourceUrl": "https://www.fabric-gps.com/api/releases?page_size=100&sort=last_modified",
   "count": 100,
   "releases": {
     "data": [
+      {
+        "active": true,
+        "blog_title": null,
+        "blog_url": null,
+        "feature_description": "Auto Classification - allow tenant admins to define which information types should be scanned in what scopes through Fabric polciies.",
+        "feature_description_html": "<p>Auto Classification - allow tenant admins to define which information types should be scanned in what scopes through Fabric polciies.</p>",
+        "feature_name": "Automatic classification",
+        "last_modified": "2026-12-31",
+        "product_id": "796a0af7-2dc7-ee11-9079-000d3a3419a8",
+        "product_name": "Administration, Governance and Security",
+        "release_date": "Q2 2027",
+        "release_item_id": "630f4d68-1ff3-f111-84e9-6045bd03380c",
+        "release_status": "Planned",
+        "release_type": "Public preview"
+      },
+      {
+        "active": true,
+        "blog_title": null,
+        "blog_url": null,
+        "feature_description": "Classification in Fabric means the ability to apply classifier values on columns and tables on Fabric structured data. The first stage: manual and programmatic classification via API is planned for Q1 of CY27. This will allow agentic usage and application of classification of the data in Fabric. This will also enable users to discover the sub-items classifications in their tenant and in the catalog, and search by this metadata.We will introduce basic custom classifications as part of this milestone, as well as control to govern which users can apply classifications.At a later stage, currently planned for Q3 of CY27, we will enable automatic classification driven by Fabric policies.",
+        "feature_description_html": "<p>Classification in Fabric means the ability to apply classifier values on columns and tables on Fabric structured data. The first stage: manual and programmatic classification via API is planned for Q1 of CY27. This will allow agentic usage and application of classification of the data in Fabric. This will also enable users to discover the sub-items classifications in their tenant and in the catalog, and search by this metadata.We will introduce basic custom classifications as part of this milestone, as well as control to govern which users can apply classifications.At a later stage, currently planned for Q3 of CY27, we will enable automatic classification driven by Fabric policies.</p>",
+        "feature_name": "Manual Classification in Fabric",
+        "last_modified": "2026-12-31",
+        "product_id": "796a0af7-2dc7-ee11-9079-000d3a3419a8",
+        "product_name": "Administration, Governance and Security",
+        "release_date": "Q1 2027",
+        "release_item_id": "d841db5b-0ce7-f111-84e7-e4fade55d2fb",
+        "release_status": "Planned",
+        "release_type": "Public preview"
+      },
       {
         "active": true,
         "blog_title": "Lineage-aware AI with the Fabric item relations API (Preview)",
@@ -1473,36 +1503,6 @@
         "release_item_id": "a59cad5e-ddb8-f011-bbd3-6045bd05dd14",
         "release_status": "Shipped",
         "release_type": "Public preview"
-      },
-      {
-        "active": true,
-        "blog_title": "What’s new with Fabric Activator: more connected and capabilities",
-        "blog_url": "https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/what%E2%80%99s-new-with-fabric-activator-more-connected-and-capabilities/5172143",
-        "feature_description": "Users can configure alerts through Fabric Activator that trigger when a resource becomes unhealthy or when a database performance metric crosses a defined threshold.Alerting is a core part of the FDH observability experience. Rather than requiring customers to build custom monitoring pipelines, FDH integrates with Fabric Activator to provide alerting directly from the integrated real-time monitoring dashboards.",
-        "feature_description_html": "<p>Users can configure alerts through Fabric Activator that trigger when a resource becomes unhealthy or when a database performance metric crosses a defined threshold.Alerting is a core part of the FDH observability experience. Rather than requiring customers to build custom monitoring pipelines, FDH integrates with Fabric Activator to provide alerting directly from the integrated real-time monitoring dashboards.</p>",
-        "feature_name": "Create Activator rules in Fabric Database Hub to monitor resource health and performance",
-        "last_modified": "2026-11-12",
-        "product_id": "58cb90aa-4203-ef11-a1fd-000d3a36eea4",
-        "product_name": "Real-Time Intelligence",
-        "release_date": "Q3 2026",
-        "release_item_id": "8afe9065-0c74-f111-ab0f-6045bd00f798",
-        "release_status": "Shipped",
-        "release_type": "Public preview"
-      },
-      {
-        "active": true,
-        "blog_title": null,
-        "blog_url": null,
-        "feature_description": "Allow users to define scripts that run automatically immediately before (pre-script) and immediately after (post-script) a warehouse deployment or git operations. This gives teams a controlled hook to prepare the environment beforehand and finalize or clean up afterward.",
-        "feature_description_html": "<p>Allow users to define scripts that run automatically immediately before (pre-script) and immediately after (post-script) a warehouse deployment or git operations. This gives teams a controlled hook to prepare the environment beforehand and finalize or clean up afterward.</p>",
-        "feature_name": "Pre/Post Scripts in GIT & Deployment Workflows",
-        "last_modified": "2026-11-12",
-        "product_id": "fa3a73cd-dcd6-ee11-9079-000d3a310f67",
-        "product_name": "Data Warehouse",
-        "release_date": "Q3 2026",
-        "release_item_id": "6b398705-1970-f111-ab0d-000d3a376137",
-        "release_status": "Shipped",
-        "release_type": "Public preview"
       }
     ],
     "links": {
@@ -1519,7 +1519,7 @@
       "page": 1,
       "page_size": 100,
       "prev_page": null,
-      "total_items": 1158,
+      "total_items": 1160,
       "total_pages": 12
     }
   }

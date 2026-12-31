@@ -1,9 +1,41 @@
 {
-  "generatedAt": "2026-12-31T10:09:49.607Z",
+  "generatedAt": "2026-12-31T17:53:51.517Z",
   "sourceUrl": "https://www.fabric-gps.com/api/changelog?days=30",
-  "count": 64,
+  "count": 66,
   "changelog": {
     "days": [
+      {
+        "count": 2,
+        "date": "2026-12-31",
+        "items": [
+          {
+            "active": true,
+            "changed_columns": [
+              "Added to roadmap"
+            ],
+            "feature_name": "Automatic classification",
+            "last_modified": "2026-12-31",
+            "product_name": "Administration, Governance and Security",
+            "release_date": "Q2 2027",
+            "release_item_id": "630f4d68-1ff3-f111-84e9-6045bd03380c",
+            "release_status": "Planned",
+            "release_type": "Public preview"
+          },
+          {
+            "active": true,
+            "changed_columns": [
+              "Added to roadmap"
+            ],
+            "feature_name": "Manual Classification in Fabric",
+            "last_modified": "2026-12-31",
+            "product_name": "Administration, Governance and Security",
+            "release_date": "Q1 2027",
+            "release_item_id": "d841db5b-0ce7-f111-84e7-e4fade55d2fb",
+            "release_status": "Planned",
+            "release_type": "Public preview"
+          }
+        ]
+      },
       {
         "count": 6,
         "date": "2026-12-30",
@@ -931,6 +963,6 @@
         ]
       }
     ],
-    "total_items": 64
+    "total_items": 66
   }
 }

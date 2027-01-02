@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2027-01-01T19:50:22.943Z",
+  "generatedAt": "2027-01-02T01:03:12.116Z",
   "sourceUrl": "https://www.fabric-gps.com/api/changelog?days=30",
-  "count": 59,
+  "count": 51,
   "changelog": {
     "days": [
       {
@@ -751,121 +751,8 @@
             "release_type": "General availability"
           }
         ]
-      },
-      {
-        "count": 8,
-        "date": "2026-12-02",
-        "items": [
-          {
-            "active": false,
-            "changed_columns": [
-              "Removed from Roadmap"
-            ],
-            "feature_name": "Find Fabric items and tables from Copilot CLI with OneLake Catalog",
-            "last_modified": "2026-12-02",
-            "product_name": "Administration, Governance and Security",
-            "release_date": "Q4 2026",
-            "release_item_id": "6754378c-e14a-f111-bec7-6045bd0a8ec1",
-            "release_status": "Planned",
-            "release_type": "General availability"
-          },
-          {
-            "active": true,
-            "changed_columns": [
-              "Release Status Planned -> Shipped"
-            ],
-            "feature_name": "OneLake catalog Search API expansion to OneLake and Semantic model tables",
-            "last_modified": "2026-12-02",
-            "product_name": "Administration, Governance and Security",
-            "release_date": "Q4 2026",
-            "release_item_id": "9bfc47ce-094d-f111-bec7-6045bd0a8ec1",
-            "release_status": "Shipped",
-            "release_type": "Public preview"
-          },
-          {
-            "active": true,
-            "changed_columns": [
-              "Release Date 2026-12-31 -> 2027-03-31"
-            ],
-            "feature_name": "Data Clustering",
-            "last_modified": "2026-12-02",
-            "product_name": "Data Warehouse",
-            "release_date": "Q1 2027",
-            "release_item_id": "5cd4b9a0-1322-f011-998a-0022480939f0",
-            "release_status": "Planned",
-            "release_type": "General availability"
-          },
-          {
-            "active": true,
-            "changed_columns": [
-              "Release Status Planned -> Shipped"
-            ],
-            "feature_name": "Fabric apps and Rayfin",
-            "last_modified": "2026-12-02",
-            "product_name": "Fabric apps",
-            "release_date": "Q4 2026",
-            "release_item_id": "6c82e242-97c6-f111-aaad-000d3a5983ef",
-            "release_status": "Shipped",
-            "release_type": "General availability"
-          },
-          {
-            "active": true,
-            "changed_columns": [
-              "Release Date 2026-09-30 -> 2026-12-31",
-              "Release Status Planned -> Shipped",
-              "Name OneLake catalog - tables data preview and quick actions -> OneLake catalog - tables data preview"
-            ],
-            "feature_name": "OneLake catalog - tables data preview",
-            "last_modified": "2026-12-02",
-            "product_name": "OneLake",
-            "release_date": "Q4 2026",
-            "release_item_id": "25d26f63-36b3-f011-bbd3-000d3a3740cc",
-            "release_status": "Shipped",
-            "release_type": "General availability"
-          },
-          {
-            "active": true,
-            "changed_columns": [
-              "Release Status Planned -> Shipped"
-            ],
-            "feature_name": "Card Visual - Trend Chart",
-            "last_modified": "2026-12-02",
-            "product_name": "Power BI",
-            "release_date": "Q4 2026",
-            "release_item_id": "df66c8a5-d46f-f111-ab0d-000d3a376137",
-            "release_status": "Shipped",
-            "release_type": "Public preview"
-          },
-          {
-            "active": true,
-            "changed_columns": [
-              "Release Type Public preview -> General availability",
-              "Release Status Planned -> Shipped"
-            ],
-            "feature_name": "Azure blob storage events enablement with Tenant Private Links",
-            "last_modified": "2026-12-02",
-            "product_name": "Real-Time Intelligence",
-            "release_date": "Q4 2026",
-            "release_item_id": "c6846700-9e3e-f111-88b5-6045bd0066ad",
-            "release_status": "Shipped",
-            "release_type": "General availability"
-          },
-          {
-            "active": false,
-            "changed_columns": [
-              "Removed from Roadmap"
-            ],
-            "feature_name": "Unified GetEvents for Fabric RTI",
-            "last_modified": "2026-12-02",
-            "product_name": "Real-Time Intelligence",
-            "release_date": "Q1 2027",
-            "release_item_id": "5087315d-e93e-f111-88b5-6045bd00f798",
-            "release_status": "Planned",
-            "release_type": "Public preview"
-          }
-        ]
       }
     ],
-    "total_items": 59
+    "total_items": 51
   }
 }
